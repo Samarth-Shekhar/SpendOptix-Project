@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-17T14:38:28.739Z",
+  "updatedAt": "2026-12-17T14:54:16.833Z",
   "overview": "SpendOptix Inventory Explorer starts from a 4-column CSV (property_name, type, cpm_inr, monthly_users) and enriches every field using deterministic, category-calibrated heuristics.",
   "rules": {
     "deduplication": "Cross-device brand duplicates in overlapping environments (e.g., aajtak.in Web + Hindi News:Aaj Tak Live TV App) are merged with an explicit cross-screen overlap discount. Distinct ad-buying formats (OTT vs CTV for JioHotstar, ZEE5, JioTV+) remain separate inventory lines.",

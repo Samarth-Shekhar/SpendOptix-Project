@@ -61,7 +61,7 @@ Because Express serves both `/api/*` and `client/dist`, SpendOptix deploys clean
 2. In the Render Dashboard, choose **New → Blueprint** and select the repository (Render will detect `render.yaml`).
 3. Alternatively, create a **Web Service** manually with:
    - **Runtime**: Node
-   - **Build Command**: `npm ci && npm run build`
+   - **Build Command**: `npm ci --include=dev && npm run build`
    - **Start Command**: `npm start`
    - **Health Check Path**: `/api/health`
    - **Environment Variables**: `NODE_ENV=production`, `DATA_STORE_DRIVER=json`
