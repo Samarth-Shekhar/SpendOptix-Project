@@ -1,0 +1,7223 @@
+[
+  {
+    "id": "jiohotstar-ott",
+    "name": "JioHotstar",
+    "displayLabel": "JioHotstar",
+    "subtitle": "OTT & Mobile Streaming (Merged JioCinema + Disney+ Hotstar)",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 1,
+        "property_name": "JioHotstar",
+        "type": "OTT",
+        "cpm_inr": 155,
+        "monthly_users": 350000000
+      }
+    ],
+    "environments": [
+      "OTT",
+      "App",
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "mediaTypes": [
+      "Video",
+      "Display"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka",
+      "Tamil Nadu",
+      "Telangana",
+      "Andhra Pradesh",
+      "West Bengal",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Kerala",
+      "Punjab"
+    ],
+    "contentCategories": [
+      "Sports",
+      "Entertainment",
+      "Kids",
+      "Regional",
+      "News"
+    ],
+    "languages": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi",
+      "Gujarati",
+      "Punjabi",
+      "Odia"
+    ],
+    "cpmInr": 155,
+    "floorCpmInr": 115,
+    "totalIndiaReach": 350000000,
+    "gender": {
+      "male": {
+        "pct": 56,
+        "users": 196000000
+      },
+      "female": {
+        "pct": 42,
+        "users": 147000000
+      },
+      "unknown": {
+        "pct": 2,
+        "users": 7000000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 25,
+        "users": 87500000
+      },
+      "25–34": {
+        "pct": 37,
+        "users": 129500000
+      },
+      "35–44": {
+        "pct": 22,
+        "users": 77000000
+      },
+      "45–54": {
+        "pct": 11,
+        "users": 38500000
+      },
+      "55+": {
+        "pct": 5,
+        "users": 17500000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 15,
+        "users": 52500000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 25,
+        "users": 87500000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 33,
+        "users": 115500000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 19,
+        "users": 66500000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 8,
+        "users": 28000000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Cricket fans",
+      "Movie buffs",
+      "Young professionals",
+      "Young parents"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 9.4,
+        "users": 33005000
+      },
+      "delhiNcr": {
+        "pct": 9,
+        "users": 31570000
+      },
+      "bengaluru": {
+        "pct": 6.2,
+        "users": 21525000
+      },
+      "hyderabad": {
+        "pct": 4.5,
+        "users": 15785000
+      },
+      "chennai": {
+        "pct": 3.3,
+        "users": 11480000
+      },
+      "pune": {
+        "pct": 3.3,
+        "users": 11480000
+      },
+      "kolkata": {
+        "pct": 2.9,
+        "users": 10045000
+      },
+      "ahmedabad": {
+        "pct": 2.5,
+        "users": 8610000
+      }
+    },
+    "top8MetroSharePct": 41,
+    "top8MetroUsers": 143500000,
+    "restOfIndiaSharePct": 59,
+    "restOfIndiaUsers": 206500000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Official multi-platform OTT presence (Android, iOS, Web/mWeb)",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from OTT/App/Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "App Store & official audio-feed catalog (11 major Indian languages + English)",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Tier-1 OTT AVOD programmatic floor (~74% of ₹155 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Pan-India SVOD/AVOD & IPL streaming benchmarks (COMSCORE/Ormax category priors)",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Pan-India SVOD/AVOD & IPL streaming benchmarks (COMSCORE/Ormax category priors)",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Mass mobile cricket + Star TV serial mix skewing Middle & Upper-Middle",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "41% Top-8 metro concentration weighted by Jio/Hotstar pan-India mobile penetration",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Cross-screen sibling: JioHotstar (CTV) maintained separately"
+      ],
+      "siblingPropertyIds": [
+        "jiohotstar-ctv"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "dramabox-ott",
+    "name": "DramaBox",
+    "displayLabel": "DramaBox",
+    "subtitle": "Short Drama Mobile App (normalized from \"DramaBox - Stream Drama Shorts\")",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 2,
+        "property_name": "DramaBox - Stream Drama Shorts",
+        "type": "OTT",
+        "cpm_inr": 155,
+        "monthly_users": 7350000
+      }
+    ],
+    "environments": [
+      "OTT",
+      "App"
+    ],
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka",
+      "Uttar Pradesh"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "Lifestyle"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "cpmInr": 155,
+    "floorCpmInr": 115,
+    "totalIndiaReach": 7350000,
+    "gender": {
+      "male": {
+        "pct": 34,
+        "users": 2499000
+      },
+      "female": {
+        "pct": 62,
+        "users": 4557000
+      },
+      "unknown": {
+        "pct": 4,
+        "users": 294000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 33,
+        "users": 2425500
+      },
+      "25–34": {
+        "pct": 39,
+        "users": 2866500
+      },
+      "35–44": {
+        "pct": 18,
+        "users": 1323000
+      },
+      "45–54": {
+        "pct": 7,
+        "users": 514500
+      },
+      "55+": {
+        "pct": 3,
+        "users": 220500
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 14,
+        "users": 1029000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 26,
+        "users": 1911000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 35,
+        "users": 2572500,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 18,
+        "users": 1323000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 7,
+        "users": 514500,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Movie buffs",
+      "Regional drama viewers",
+      "Young professionals"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 11.1,
+        "users": 814154
+      },
+      "delhiNcr": {
+        "pct": 11.5,
+        "users": 848077
+      },
+      "bengaluru": {
+        "pct": 7.4,
+        "users": 542769
+      },
+      "hyderabad": {
+        "pct": 4.6,
+        "users": 339231
+      },
+      "chennai": {
+        "pct": 3.7,
+        "users": 271385
+      },
+      "pune": {
+        "pct": 3.7,
+        "users": 271385
+      },
+      "kolkata": {
+        "pct": 3.2,
+        "users": 237461
+      },
+      "ahmedabad": {
+        "pct": 2.8,
+        "users": 203538
+      }
+    },
+    "top8MetroSharePct": 48,
+    "top8MetroUsers": 3528000,
+    "restOfIndiaSharePct": 52,
+    "restOfIndiaUsers": 3822000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Mobile app only (Android & iOS vertical video)",
+        "confidence": "Low"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from OTT/App ad-serving formats (Video/Display capabilities)",
+        "confidence": "Low"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Low"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Play Store listing: English + Hindi dubbed/subtitled drama catalog",
+        "confidence": "Medium"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Mobile vertical-video OTT floor (~74% of ₹155 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Low"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Vertical micro-drama genre benchmark (strong female 18-34 skew)",
+        "confidence": "Low"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Vertical micro-drama genre benchmark (strong female 18-34 skew)",
+        "confidence": "Low"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Urban young-adult mobile entertainment curve",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Low"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Mobile micro-drama urban/tier-1 download skew (48% Top-8 metros)",
+        "confidence": "Low"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Low",
+      "flags": [
+        "Name variant normalized",
+        "Global short-drama app with India Hindi/English localization"
+      ],
+      "indianRelevance": "Niche / Global in India"
+    }
+  },
+  {
+    "id": "aaj-tak",
+    "name": "Aaj Tak",
+    "displayLabel": "Aaj Tak",
+    "subtitle": "Merged Web + App/OTT (\"aajtak.in\" + \"Hindi News:Aaj Tak Live TV App\")",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 3,
+        "property_name": "Hindi News:Aaj Tak Live TV App",
+        "type": "OTT",
+        "cpm_inr": 110,
+        "monthly_users": 15000000
+      },
+      {
+        "rowNumber": 30,
+        "property_name": "aajtak.in",
+        "type": "Web",
+        "cpm_inr": 70,
+        "monthly_users": 70000000
+      }
+    ],
+    "environments": [
+      "App",
+      "OTT",
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "mediaTypes": [
+      "Video",
+      "Display"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Delhi NCR",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Rajasthan",
+      "Gujarat"
+    ],
+    "contentCategories": [
+      "News",
+      "Regional"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "cpmInr": 77,
+    "floorCpmInr": 55,
+    "totalIndiaReach": 75000000,
+    "gender": {
+      "male": {
+        "pct": 64,
+        "users": 48000000
+      },
+      "female": {
+        "pct": 33,
+        "users": 24750000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 2250000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 17,
+        "users": 12750000
+      },
+      "25–34": {
+        "pct": 30,
+        "users": 22500000
+      },
+      "35–44": {
+        "pct": 26,
+        "users": 19500000
+      },
+      "45–54": {
+        "pct": 17,
+        "users": 12750000
+      },
+      "55+": {
+        "pct": 10,
+        "users": 7500000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 11,
+        "users": 8250000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 21,
+        "users": 15750000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 34,
+        "users": 25500000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 23,
+        "users": 17250000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 11,
+        "users": 8250000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "News readers",
+      "Auto intenders",
+      "Young professionals"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 6.1,
+        "users": 4590000
+      },
+      "delhiNcr": {
+        "pct": 15.1,
+        "users": 11340000
+      },
+      "bengaluru": {
+        "pct": 2.5,
+        "users": 1890000
+      },
+      "hyderabad": {
+        "pct": 1.8,
+        "users": 1350000
+      },
+      "chennai": {
+        "pct": 0.7,
+        "users": 540000
+      },
+      "pune": {
+        "pct": 3.2,
+        "users": 2430000
+      },
+      "kolkata": {
+        "pct": 2.9,
+        "users": 2160000
+      },
+      "ahmedabad": {
+        "pct": 3.6,
+        "users": 2700000
+      }
+    },
+    "top8MetroSharePct": 36,
+    "top8MetroUsers": 27000000,
+    "restOfIndiaSharePct": 64,
+    "restOfIndiaUsers": 48000000,
+    "provenance": {
+      "identity": {
+        "status": "estimated",
+        "method": "Name-variant & domain deduplication (Web + App unified into single brand property)",
+        "confidence": "Medium"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Merged Android/iOS Live TV App + aajtak.in Web/mWeb",
+        "confidence": "Medium"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from App/OTT/Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "Medium"
+      },
+      "environments": {
+        "status": "estimated",
+        "method": "Combined from merged App/OTT and Web CSV source rows",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Verified aajtak.in & Aaj Tak Live TV App primary Hindi publishing",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "estimated",
+        "method": "Reach-weighted blended rate card across merged Web (₹70) and App/OTT (₹110) rows",
+        "confidence": "Medium"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Blended news Web + App video floor (~71% of ₹77 blended CPM)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "estimated",
+        "method": "Assumed deduplicated union (unverified): 70M Web + 15M App − assumed 2/3 app-on-web overlap (10M) = 75M",
+        "confidence": "Medium"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Hindi news digital publisher benchmark (male-leaning, broader 25-54 age spread)",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Hindi news digital publisher benchmark (male-leaning, broader 25-54 age spread)",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Mass Hindi heartland news readership distribution",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Hindi-belt concentration (Delhi NCR 42% of metro share; 64% non-metro HSM)",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Medium",
+      "flags": [
+        "Merged duplicate: aajtak.in (Web, 70M) + Aaj Tak Live TV App (OTT, 15M) with assumed 10M overlap"
+      ],
+      "mergedFrom": [
+        "Hindi News:Aaj Tak Live TV App (OTT)",
+        "aajtak.in (Web)"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "zee5-ott",
+    "name": "ZEE5",
+    "displayLabel": "ZEE5",
+    "subtitle": "Multi-language OTT (normalized from \"ZEE5: Movies, TV Shows, Series\")",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 4,
+        "property_name": "ZEE5: Movies, TV Shows, Series",
+        "type": "OTT",
+        "cpm_inr": 180,
+        "monthly_users": 79000000
+      }
+    ],
+    "environments": [
+      "OTT",
+      "App",
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "mediaTypes": [
+      "Video",
+      "Display"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "West Bengal",
+      "Karnataka",
+      "Tamil Nadu",
+      "Telangana",
+      "Uttar Pradesh",
+      "Gujarat",
+      "Punjab"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "Regional",
+      "News",
+      "Music"
+    ],
+    "languages": [
+      "Hindi",
+      "English",
+      "Marathi",
+      "Tamil",
+      "Telugu",
+      "Bengali",
+      "Kannada",
+      "Malayalam",
+      "Gujarati",
+      "Punjabi",
+      "Odia"
+    ],
+    "cpmInr": 180,
+    "floorCpmInr": 135,
+    "totalIndiaReach": 79000000,
+    "gender": {
+      "male": {
+        "pct": 48,
+        "users": 37920000
+      },
+      "female": {
+        "pct": 49,
+        "users": 38710000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 2370000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 21,
+        "users": 16590000
+      },
+      "25–34": {
+        "pct": 36,
+        "users": 28440000
+      },
+      "35–44": {
+        "pct": 24,
+        "users": 18960000
+      },
+      "45–54": {
+        "pct": 13,
+        "users": 10270000
+      },
+      "55+": {
+        "pct": 6,
+        "users": 4740000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 16,
+        "users": 12640000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 26,
+        "users": 20540000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 34,
+        "users": 26860000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 17,
+        "users": 13430000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 7,
+        "users": 5530000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Movie buffs",
+      "Regional drama viewers",
+      "Young parents",
+      "Young professionals"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 10.2,
+        "users": 8046296
+      },
+      "delhiNcr": {
+        "pct": 9.4,
+        "users": 7402593
+      },
+      "bengaluru": {
+        "pct": 6.1,
+        "users": 4827778
+      },
+      "hyderabad": {
+        "pct": 4.1,
+        "users": 3218519
+      },
+      "chennai": {
+        "pct": 3.3,
+        "users": 2574815
+      },
+      "pune": {
+        "pct": 4.1,
+        "users": 3218518
+      },
+      "kolkata": {
+        "pct": 4.5,
+        "users": 3540370
+      },
+      "ahmedabad": {
+        "pct": 2.4,
+        "users": 1931111
+      }
+    },
+    "top8MetroSharePct": 44,
+    "top8MetroUsers": 34760000,
+    "restOfIndiaSharePct": 56,
+    "restOfIndiaUsers": 44240000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Android, iOS, and Web streaming portal",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from OTT/App/Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Play Store & ZEE5 catalog (11 Indian languages + English)",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "AVOD/TV-catchup OTT floor (~75% of ₹180 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "ZEE network GEC/serial & regional movie audience profile (slight female skew)",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "ZEE network GEC/serial & regional movie audience profile (slight female skew)",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Urban/semi-urban GEC household distribution (Middle & Upper-Middle core)",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Strong Mumbai/Maharashtra, Delhi NCR & Kolkata TV-catchup urban footprint",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Name variant normalized",
+        "Cross-screen sibling: ZEE5 (CTV) maintained separately"
+      ],
+      "siblingPropertyIds": [
+        "zee5-ctv"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "viki-ott",
+    "name": "Rakuten Viki",
+    "displayLabel": "Rakuten Viki",
+    "subtitle": "Asian & K-Drama OTT (normalized from \"Viki: Asian Dramas & Movies\")",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 5,
+        "property_name": "Viki: Asian Dramas & Movies",
+        "type": "OTT",
+        "cpm_inr": 180,
+        "monthly_users": 800000
+      }
+    ],
+    "environments": [
+      "OTT",
+      "App",
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka",
+      "Tamil Nadu",
+      "West Bengal"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "Lifestyle"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cpmInr": 180,
+    "floorCpmInr": 130,
+    "totalIndiaReach": 800000,
+    "gender": {
+      "male": {
+        "pct": 24,
+        "users": 192000
+      },
+      "female": {
+        "pct": 73,
+        "users": 584000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 24000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 44,
+        "users": 352000
+      },
+      "25–34": {
+        "pct": 37,
+        "users": 296000
+      },
+      "35–44": {
+        "pct": 13,
+        "users": 104000
+      },
+      "45–54": {
+        "pct": 4,
+        "users": 32000
+      },
+      "55+": {
+        "pct": 2,
+        "users": 16000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 24,
+        "users": 192000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 34,
+        "users": 272000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 28,
+        "users": 224000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 11,
+        "users": 88000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 3,
+        "users": 24000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Movie buffs",
+      "Young professionals"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 17.1,
+        "users": 136538
+      },
+      "delhiNcr": {
+        "pct": 16.4,
+        "users": 131077
+      },
+      "bengaluru": {
+        "pct": 14.3,
+        "users": 114692
+      },
+      "hyderabad": {
+        "pct": 6.8,
+        "users": 54615
+      },
+      "chennai": {
+        "pct": 4.8,
+        "users": 38231
+      },
+      "pune": {
+        "pct": 4.8,
+        "users": 38231
+      },
+      "kolkata": {
+        "pct": 4.8,
+        "users": 38231
+      },
+      "ahmedabad": {
+        "pct": 2,
+        "users": 16385
+      }
+    },
+    "top8MetroSharePct": 71,
+    "top8MetroUsers": 568000,
+    "restOfIndiaSharePct": 29,
+    "restOfIndiaUsers": 232000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Android, iOS, and Web streaming",
+        "confidence": "Low"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from OTT/App/Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "Low"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Primarily Korean/Asian audio with English & selective Hindi subtitles",
+        "confidence": "Medium"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Niche OTT video floor (~72% of ₹180 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Low"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "K-drama OTT benchmark (heavily female Gen-Z/young millennial metro audience)",
+        "confidence": "Low"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "K-drama OTT benchmark (heavily female Gen-Z/young millennial metro audience)",
+        "confidence": "Low"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Urban college/young-professional tier-1 audience",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Low"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "English-subtitled K-drama consumption heavily skewed to Top-8 metros (71%)",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Low",
+      "flags": [
+        "Niche global K-drama OTT (800K India MAU)",
+        "Non-Indian primary catalog (English subtitles)"
+      ],
+      "indianRelevance": "Niche / Global in India"
+    }
+  },
+  {
+    "id": "jiotv-plus-ott",
+    "name": "JioTV+",
+    "displayLabel": "JioTV+",
+    "subtitle": "Live TV & OTT Aggregator (normalized from \"JioTV+: LiveTV & OTTs\")",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 6,
+        "property_name": "JioTV+: LiveTV & OTTs",
+        "type": "OTT",
+        "cpm_inr": 155,
+        "monthly_users": 18000000
+      }
+    ],
+    "environments": [
+      "OTT",
+      "App"
+    ],
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Gujarat",
+      "Karnataka",
+      "Uttar Pradesh"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "News",
+      "Sports",
+      "Regional",
+      "Kids",
+      "Music"
+    ],
+    "languages": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi",
+      "Gujarati",
+      "Punjabi",
+      "Odia"
+    ],
+    "cpmInr": 155,
+    "floorCpmInr": 115,
+    "totalIndiaReach": 18000000,
+    "gender": {
+      "male": {
+        "pct": 58,
+        "users": 10440000
+      },
+      "female": {
+        "pct": 39,
+        "users": 7020000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 540000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 22,
+        "users": 3960000
+      },
+      "25–34": {
+        "pct": 34,
+        "users": 6120000
+      },
+      "35–44": {
+        "pct": 24,
+        "users": 4320000
+      },
+      "45–54": {
+        "pct": 13,
+        "users": 2340000
+      },
+      "55+": {
+        "pct": 7,
+        "users": 1260000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 15,
+        "users": 2700000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 25,
+        "users": 4500000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 33,
+        "users": 5940000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 19,
+        "users": 3420000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 8,
+        "users": 1440000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Movie buffs",
+      "News readers",
+      "Cricket fans",
+      "Regional drama viewers"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 9.8,
+        "users": 1769143
+      },
+      "delhiNcr": {
+        "pct": 9.8,
+        "users": 1769143
+      },
+      "bengaluru": {
+        "pct": 6.1,
+        "users": 1105714
+      },
+      "hyderabad": {
+        "pct": 4.1,
+        "users": 737143
+      },
+      "chennai": {
+        "pct": 3.3,
+        "users": 589714
+      },
+      "pune": {
+        "pct": 3.3,
+        "users": 589714
+      },
+      "kolkata": {
+        "pct": 2.9,
+        "users": 516000
+      },
+      "ahmedabad": {
+        "pct": 3.7,
+        "users": 663429
+      }
+    },
+    "top8MetroSharePct": 43,
+    "top8MetroUsers": 7740000,
+    "restOfIndiaSharePct": 57,
+    "restOfIndiaUsers": 10260000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Mobile OTT aggregator listing (Android/iOS)",
+        "confidence": "Medium"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from OTT/App ad-serving formats (Video/Display capabilities)",
+        "confidence": "Medium"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Aggregator channel lineup spans all major Indian broadcast languages",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Telco-bundled OTT aggregator floor (~74% of ₹155 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Medium"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Jio telecom & aggregator live-TV viewer profile",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Jio telecom & aggregator live-TV viewer profile",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Broad postpaid/prepaid + fiber aggregator household mix",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "43% Top-8 metro share matching Jio Fiber & 4G/5G urban subscriber distribution",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Medium",
+      "flags": [
+        "Cross-screen MAU warning: identical 18M MAU reported on OTT and CTV rows"
+      ],
+      "siblingPropertyIds": [
+        "jiotv-plus-ctv",
+        "jio-set-top-box-ctv"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "sun-nxt-ott",
+    "name": "Sun NXT",
+    "displayLabel": "Sun NXT",
+    "subtitle": "South Indian Live TV & Movies (normalized from \"Sun NXT - Live TV & Movies\")",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 7,
+        "property_name": "Sun NXT - Live TV & Movies",
+        "type": "OTT",
+        "cpm_inr": 245,
+        "monthly_users": 12500000
+      }
+    ],
+    "environments": [
+      "OTT",
+      "App",
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "mediaTypes": [
+      "Video",
+      "Display"
+    ],
+    "geographyScope": "Regional",
+    "geographies": [
+      "Top 8 metros",
+      "Tamil Nadu",
+      "Telangana",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Kerala",
+      "Maharashtra",
+      "West Bengal"
+    ],
+    "contentCategories": [
+      "Regional",
+      "Entertainment",
+      "Music",
+      "News"
+    ],
+    "languages": [
+      "Tamil",
+      "Telugu",
+      "Malayalam",
+      "Kannada",
+      "Bengali",
+      "Marathi"
+    ],
+    "cpmInr": 245,
+    "floorCpmInr": 186,
+    "totalIndiaReach": 12500000,
+    "gender": {
+      "male": {
+        "pct": 49,
+        "users": 6125000
+      },
+      "female": {
+        "pct": 48,
+        "users": 6000000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 375000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 19,
+        "users": 2375000
+      },
+      "25–34": {
+        "pct": 32,
+        "users": 4000000
+      },
+      "35–44": {
+        "pct": 26,
+        "users": 3250000
+      },
+      "45–54": {
+        "pct": 15,
+        "users": 1875000
+      },
+      "55+": {
+        "pct": 8,
+        "users": 1000000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 14,
+        "users": 1750000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 24,
+        "users": 3000000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 36,
+        "users": 4500000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 19,
+        "users": 2375000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 7,
+        "users": 875000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Regional drama viewers",
+      "Movie buffs",
+      "Young parents"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 2.7,
+        "users": 337500
+      },
+      "delhiNcr": {
+        "pct": 1.8,
+        "users": 225000
+      },
+      "bengaluru": {
+        "pct": 10.3,
+        "users": 1293750
+      },
+      "hyderabad": {
+        "pct": 12.6,
+        "users": 1575000
+      },
+      "chennai": {
+        "pct": 14.4,
+        "users": 1800000
+      },
+      "pune": {
+        "pct": 1.4,
+        "users": 168750
+      },
+      "kolkata": {
+        "pct": 0.9,
+        "users": 112500
+      },
+      "ahmedabad": {
+        "pct": 0.9,
+        "users": 112500
+      }
+    },
+    "top8MetroSharePct": 45,
+    "top8MetroUsers": 5625000,
+    "restOfIndiaSharePct": 55,
+    "restOfIndiaUsers": 6875000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Android, iOS & Web streaming",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from OTT/App/Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "Regional footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Official Sun NXT catalog: Tamil, Telugu, Malayalam, Kannada, Bengali, Marathi (no Hindi feed)",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "Low",
+        "sourceNote": "Rate-card CPM ₹245 is 58% above OTT median (₹155)."
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Regional tier-1 OTT video floor (~76% of ₹245 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Sun TV Network South-Indian family & serial audience benchmarks",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Sun TV Network South-Indian family & serial audience benchmarks",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "South-Indian urban & tier-2/3 cable-bundle households",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Concentrated in Chennai (32%), Hyderabad (28%) & Bengaluru (23%)",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Name variant normalized",
+        "South-India regional skew (no Hindi audio catalog)"
+      ],
+      "cpmOutlier": {
+        "isOutlier": true,
+        "direction": "high",
+        "categoryMedian": 155,
+        "note": "Rate-card CPM ₹245 is 58% above OTT median (₹155)."
+      },
+      "indianRelevance": "Regional Indian"
+    }
+  },
+  {
+    "id": "plex-ott",
+    "name": "Plex",
+    "displayLabel": "Plex (Excluded)",
+    "subtitle": "US/Global Media Server & FAST (from \"Plex: Find Movies & TV Shows\")",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 8,
+        "property_name": "Plex: Find Movies & TV Shows",
+        "type": "OTT",
+        "cpm_inr": 265,
+        "monthly_users": 200000
+      }
+    ],
+    "environments": [
+      "OTT",
+      "App",
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "Top 8 metros"
+    ],
+    "contentCategories": [
+      "Entertainment"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cpmInr": 265,
+    "floorCpmInr": 199,
+    "totalIndiaReach": 200000,
+    "gender": {
+      "male": {
+        "pct": 76,
+        "users": 152000
+      },
+      "female": {
+        "pct": 21,
+        "users": 42000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 6000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 20,
+        "users": 40000
+      },
+      "25–34": {
+        "pct": 42,
+        "users": 84000
+      },
+      "35–44": {
+        "pct": 26,
+        "users": 52000
+      },
+      "45–54": {
+        "pct": 9,
+        "users": 18000
+      },
+      "55+": {
+        "pct": 3,
+        "users": 6000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 40,
+        "users": 80000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 34,
+        "users": 68000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 18,
+        "users": 36000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 6,
+        "users": 12000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 2,
+        "users": 4000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Movie buffs"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 18.9,
+        "users": 37720
+      },
+      "delhiNcr": {
+        "pct": 20.5,
+        "users": 41000
+      },
+      "bengaluru": {
+        "pct": 18,
+        "users": 36080
+      },
+      "hyderabad": {
+        "pct": 8.2,
+        "users": 16400
+      },
+      "chennai": {
+        "pct": 5.7,
+        "users": 11480
+      },
+      "pune": {
+        "pct": 5.7,
+        "users": 11480
+      },
+      "kolkata": {
+        "pct": 2.5,
+        "users": 4920
+      },
+      "ahmedabad": {
+        "pct": 2.5,
+        "users": 4920
+      }
+    },
+    "top8MetroSharePct": 82,
+    "top8MetroUsers": 164000,
+    "restOfIndiaSharePct": 18,
+    "restOfIndiaUsers": 36000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Multi-platform global app",
+        "confidence": "Low"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from OTT/App/Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "Low"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Low"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Predominantly US/English FAST catalog",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "Low",
+        "sourceNote": "Rate-card CPM ₹265 is 71% above OTT median (₹155)."
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Nominal 75% floor of ₹265 outlier rate card",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Low"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Tech/expat homelab & US FAST viewer skew",
+        "confidence": "Low"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Tech/expat homelab & US FAST viewer skew",
+        "confidence": "Low"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Urban tech enthusiast profile",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Low"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Niche metro tech users (82% Top-8 metros)",
+        "confidence": "Low"
+      }
+    },
+    "quality": {
+      "status": "excluded",
+      "overallConfidence": "Low",
+      "flags": [
+        "Excluded: Non-Indian primary service",
+        "CPM Outlier (High: ₹265 for 200K MAU)"
+      ],
+      "cpmOutlier": {
+        "isOutlier": true,
+        "direction": "high",
+        "categoryMedian": 155,
+        "note": "Rate-card CPM ₹265 is 71% above OTT median (₹155)."
+      },
+      "exclusionReason": "Primarily US/global personal media server & Western FAST service; tiny 200K India MAU with non-Indian catalog and high ₹265 CPM outlier.",
+      "indianRelevance": "Non-Indian / Unsuitable"
+    }
+  },
+  {
+    "id": "soda-reels-ott",
+    "name": "Soda Reels",
+    "displayLabel": "Soda Reels",
+    "subtitle": "Micro-Scale Short Drama App (normalized from \"Soda Reels - Drama & show\")",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 9,
+        "property_name": "Soda Reels - Drama & show",
+        "type": "OTT",
+        "cpm_inr": 110,
+        "monthly_users": 150000
+      }
+    ],
+    "environments": [
+      "OTT",
+      "App"
+    ],
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka"
+    ],
+    "contentCategories": [
+      "Entertainment"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cpmInr": 110,
+    "floorCpmInr": 80,
+    "totalIndiaReach": 150000,
+    "gender": {
+      "male": {
+        "pct": 38,
+        "users": 57000
+      },
+      "female": {
+        "pct": 57,
+        "users": 85500
+      },
+      "unknown": {
+        "pct": 5,
+        "users": 7500
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 36,
+        "users": 54000
+      },
+      "25–34": {
+        "pct": 36,
+        "users": 54000
+      },
+      "35–44": {
+        "pct": 17,
+        "users": 25500
+      },
+      "45–54": {
+        "pct": 7,
+        "users": 10500
+      },
+      "55+": {
+        "pct": 4,
+        "users": 6000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 12,
+        "users": 18000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 24,
+        "users": 36000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 35,
+        "users": 52500,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 20,
+        "users": 30000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 9,
+        "users": 13500,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Movie buffs"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 11.4,
+        "users": 17160
+      },
+      "delhiNcr": {
+        "pct": 12.5,
+        "users": 18720
+      },
+      "bengaluru": {
+        "pct": 7.8,
+        "users": 11700
+      },
+      "hyderabad": {
+        "pct": 5.2,
+        "users": 7800
+      },
+      "chennai": {
+        "pct": 4.2,
+        "users": 6240
+      },
+      "pune": {
+        "pct": 4.2,
+        "users": 6240
+      },
+      "kolkata": {
+        "pct": 3.6,
+        "users": 5460
+      },
+      "ahmedabad": {
+        "pct": 3.1,
+        "users": 4680
+      }
+    },
+    "top8MetroSharePct": 52,
+    "top8MetroUsers": 78000,
+    "restOfIndiaSharePct": 48,
+    "restOfIndiaUsers": 72000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Mobile app (Android & iOS)",
+        "confidence": "Low"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from OTT/App ad-serving formats (Video/Display capabilities)",
+        "confidence": "Low"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Low"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "App store metadata indicates English/Hindi UI & shorts",
+        "confidence": "Low"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Long-tail app video floor (~73% of ₹110 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Low"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Short-drama app category benchmark (unverified publisher telemetry)",
+        "confidence": "Low"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Short-drama app category benchmark (unverified publisher telemetry)",
+        "confidence": "Low"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Long-tail mobile entertainment distribution",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Low"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Estimated tier-1/tier-2 mobile entertainment split (52% Top-8 metros)",
+        "confidence": "Low"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Low",
+      "flags": [
+        "Micro-scale inventory (150K MAU)",
+        "Low publisher verification"
+      ],
+      "indianRelevance": "Niche / Global in India"
+    }
+  },
+  {
+    "id": "fun-drama-ott",
+    "name": "Fun Drama",
+    "displayLabel": "Fun Drama",
+    "subtitle": "Sub-Scale Short Drama App (normalized from \"Fun Drama - Watch Short Dramas\")",
+    "originalType": "OTT",
+    "sources": [
+      {
+        "rowNumber": 10,
+        "property_name": "Fun Drama - Watch Short Dramas",
+        "type": "OTT",
+        "cpm_inr": 155,
+        "monthly_users": 50000
+      }
+    ],
+    "environments": [
+      "OTT",
+      "App"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR"
+    ],
+    "contentCategories": [
+      "Entertainment"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cpmInr": 155,
+    "floorCpmInr": 105,
+    "totalIndiaReach": 50000,
+    "gender": {
+      "male": {
+        "pct": 36,
+        "users": 18000
+      },
+      "female": {
+        "pct": 58,
+        "users": 29000
+      },
+      "unknown": {
+        "pct": 6,
+        "users": 3000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 38,
+        "users": 19000
+      },
+      "25–34": {
+        "pct": 35,
+        "users": 17500
+      },
+      "35–44": {
+        "pct": 16,
+        "users": 8000
+      },
+      "45–54": {
+        "pct": 7,
+        "users": 3500
+      },
+      "55+": {
+        "pct": 4,
+        "users": 2000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 11,
+        "users": 5500,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 22,
+        "users": 11000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 34,
+        "users": 17000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 23,
+        "users": 11500,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 10,
+        "users": 5000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Movie buffs"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 11,
+        "users": 5500
+      },
+      "delhiNcr": {
+        "pct": 12,
+        "users": 6000
+      },
+      "bengaluru": {
+        "pct": 7.5,
+        "users": 3750
+      },
+      "hyderabad": {
+        "pct": 5,
+        "users": 2500
+      },
+      "chennai": {
+        "pct": 4,
+        "users": 2000
+      },
+      "pune": {
+        "pct": 4,
+        "users": 2000
+      },
+      "kolkata": {
+        "pct": 3.5,
+        "users": 1750
+      },
+      "ahmedabad": {
+        "pct": 3,
+        "users": 1500
+      }
+    },
+    "top8MetroSharePct": 50,
+    "top8MetroUsers": 25000,
+    "restOfIndiaSharePct": 50,
+    "restOfIndiaUsers": 25000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Android app",
+        "confidence": "Low"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from OTT/App ad-serving formats (Video/Display capabilities)",
+        "confidence": "Low"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Low"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "App store listing (English/Hindi short dramas)",
+        "confidence": "Low"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "Low",
+        "sourceNote": "Disproportionate ₹155 CPM for sub-scale 50K India MAU."
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Sub-scale long-tail discount floor (~68% of ₹155 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Low"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Category benchmark fallback; tiny 50K MAU limits statistical confidence",
+        "confidence": "Low"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Category benchmark fallback; tiny 50K MAU limits statistical confidence",
+        "confidence": "Low"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Default long-tail mobile audience curve",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Low"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Default urban mobile entertainment split (50% Top-8 metros)",
+        "confidence": "Low"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Low",
+      "flags": [
+        "Sub-scale inventory (50K MAU)",
+        "CPM-to-Reach Outlier (₹155 CPM for 50K MAU)"
+      ],
+      "cpmOutlier": {
+        "isOutlier": true,
+        "direction": "high",
+        "categoryMedian": 155,
+        "note": "Disproportionate ₹155 CPM for sub-scale 50K India MAU."
+      },
+      "indianRelevance": "Niche / Global in India"
+    }
+  },
+  {
+    "id": "coolita-ctv",
+    "name": "Coolita Channel",
+    "displayLabel": "Coolita Channel (Excluded)",
+    "subtitle": "SEA-Focused Smart TV OS FAST (from \"Coolita Channel\")",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 11,
+        "property_name": "Coolita Channel",
+        "type": "CTV",
+        "cpm_inr": 205,
+        "monthly_users": 2000000
+      }
+    ],
+    "environments": [
+      "CTV"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "Top 8 metros"
+    ],
+    "contentCategories": [
+      "Entertainment"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cpmInr": 205,
+    "floorCpmInr": 154,
+    "totalIndiaReach": 2000000,
+    "gender": {
+      "male": {
+        "pct": 54,
+        "users": 1080000
+      },
+      "female": {
+        "pct": 41,
+        "users": 820000
+      },
+      "unknown": {
+        "pct": 5,
+        "users": 100000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 20,
+        "users": 400000
+      },
+      "25–34": {
+        "pct": 34,
+        "users": 680000
+      },
+      "35–44": {
+        "pct": 25,
+        "users": 500000
+      },
+      "45–54": {
+        "pct": 14,
+        "users": 280000
+      },
+      "55+": {
+        "pct": 7,
+        "users": 140000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 18,
+        "users": 360000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 30,
+        "users": 600000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 34,
+        "users": 680000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 13,
+        "users": 260000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 5,
+        "users": 100000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Cord-cutters & smart TV households"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 12.8,
+        "users": 255200
+      },
+      "delhiNcr": {
+        "pct": 13.9,
+        "users": 278400
+      },
+      "bengaluru": {
+        "pct": 8.7,
+        "users": 174000
+      },
+      "hyderabad": {
+        "pct": 5.8,
+        "users": 116000
+      },
+      "chennai": {
+        "pct": 4.6,
+        "users": 92800
+      },
+      "pune": {
+        "pct": 4.6,
+        "users": 92800
+      },
+      "kolkata": {
+        "pct": 4.1,
+        "users": 81200
+      },
+      "ahmedabad": {
+        "pct": 3.5,
+        "users": 69600
+      }
+    },
+    "top8MetroSharePct": 58,
+    "top8MetroUsers": 1160000,
+    "restOfIndiaSharePct": 42,
+    "restOfIndiaUsers": 840000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Coolita OS (Coocaa/Skyworth)",
+        "confidence": "Low"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV ad-serving formats (Video/Display capabilities)",
+        "confidence": "Low"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Low"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "SEA/English FAST feed",
+        "confidence": "Low"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Nominal 75% floor of ₹205 rate card",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Low"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "OEM budget CTV baseline",
+        "confidence": "Low"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "OEM budget CTV baseline",
+        "confidence": "Low"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Budget smart TV household baseline",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Low"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Unverified metro estimate",
+        "confidence": "Low"
+      }
+    },
+    "quality": {
+      "status": "excluded",
+      "overallConfidence": "Low",
+      "flags": [
+        "Excluded: Non-Indian primary market (SEA)",
+        "Unverified 2M India CTV MAU"
+      ],
+      "exclusionReason": "Coolita OS primarily serves Southeast Asian smart TV markets (Indonesia, Vietnam, Thailand); lacks verified Indian audience delivery or local Indian FAST feed.",
+      "indianRelevance": "Non-Indian / Unsuitable"
+    }
+  },
+  {
+    "id": "jiohotstar-ctv",
+    "name": "JioHotstar (CTV)",
+    "displayLabel": "JioHotstar (CTV)",
+    "subtitle": "Connected TV / Living Room Big-Screen Inventory",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 12,
+        "property_name": "JioHotstar",
+        "type": "CTV",
+        "cpm_inr": 220,
+        "monthly_users": 35000000
+      }
+    ],
+    "environments": [
+      "CTV",
+      "OTT"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka",
+      "Tamil Nadu",
+      "Telangana",
+      "Gujarat"
+    ],
+    "contentCategories": [
+      "Sports",
+      "Entertainment",
+      "Kids",
+      "Regional"
+    ],
+    "languages": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi",
+      "Gujarati",
+      "Punjabi"
+    ],
+    "cpmInr": 220,
+    "floorCpmInr": 169,
+    "totalIndiaReach": 35000000,
+    "gender": {
+      "male": {
+        "pct": 51,
+        "users": 17850000
+      },
+      "female": {
+        "pct": 45,
+        "users": 15750000
+      },
+      "unknown": {
+        "pct": 4,
+        "users": 1400000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 16,
+        "users": 5600000
+      },
+      "25–34": {
+        "pct": 33,
+        "users": 11550000
+      },
+      "35–44": {
+        "pct": 27,
+        "users": 9450000
+      },
+      "45–54": {
+        "pct": 15,
+        "users": 5250000
+      },
+      "55+": {
+        "pct": 9,
+        "users": 3150000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 34,
+        "users": 11900000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 34,
+        "users": 11900000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 22,
+        "users": 7700000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 8,
+        "users": 2800000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 2,
+        "users": 700000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Cricket fans",
+      "Movie buffs",
+      "Cord-cutters & smart TV households",
+      "Auto intenders",
+      "Young parents"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 16.7,
+        "users": 5828571
+      },
+      "delhiNcr": {
+        "pct": 16.7,
+        "users": 5828571
+      },
+      "bengaluru": {
+        "pct": 13.9,
+        "users": 4857143
+      },
+      "hyderabad": {
+        "pct": 6.9,
+        "users": 2428572
+      },
+      "chennai": {
+        "pct": 4.9,
+        "users": 1700000
+      },
+      "pune": {
+        "pct": 4.9,
+        "users": 1700000
+      },
+      "kolkata": {
+        "pct": 2.1,
+        "users": 728572
+      },
+      "ahmedabad": {
+        "pct": 2.1,
+        "users": 728571
+      }
+    },
+    "top8MetroSharePct": 68,
+    "top8MetroUsers": 23800000,
+    "restOfIndiaSharePct": 32,
+    "restOfIndiaUsers": 11200000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Smart TV OS footprint (Android TV, Tizen, webOS, Fire TV, Apple TV)",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV/OTT ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "CTV app multi-language catalog (Hindi, English + 8 regional feeds)",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "CTV living-room video floor (~77% of ₹220 CTV rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "CTV household co-viewing model (broader family age curve & balanced gender)",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "CTV household co-viewing model (broader family age curve & balanced gender)",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Smart TV + Fiber broadband ownership implies Premium/Upper-Middle skew",
+        "confidence": "High"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Smart-TV & broadband penetration index (68% Top-8 metro concentration)",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Cross-screen sibling: JioHotstar (OTT) maintained separately"
+      ],
+      "siblingPropertyIds": [
+        "jiohotstar-ott"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "jiotv-plus-ctv",
+    "name": "JioTV+ (CTV)",
+    "displayLabel": "JioTV+ (CTV)",
+    "subtitle": "Smart TV Aggregator App (normalized casing from \"Jiotv+\")",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 13,
+        "property_name": "Jiotv+",
+        "type": "CTV",
+        "cpm_inr": 165,
+        "monthly_users": 18000000
+      }
+    ],
+    "environments": [
+      "CTV"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Gujarat",
+      "Karnataka",
+      "Telangana"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "News",
+      "Sports",
+      "Regional",
+      "Kids"
+    ],
+    "languages": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi",
+      "Gujarati",
+      "Punjabi"
+    ],
+    "cpmInr": 165,
+    "floorCpmInr": 125,
+    "totalIndiaReach": 18000000,
+    "gender": {
+      "male": {
+        "pct": 50,
+        "users": 9000000
+      },
+      "female": {
+        "pct": 46,
+        "users": 8280000
+      },
+      "unknown": {
+        "pct": 4,
+        "users": 720000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 15,
+        "users": 2700000
+      },
+      "25–34": {
+        "pct": 30,
+        "users": 5400000
+      },
+      "35–44": {
+        "pct": 27,
+        "users": 4860000
+      },
+      "45–54": {
+        "pct": 18,
+        "users": 3240000
+      },
+      "55+": {
+        "pct": 10,
+        "users": 1800000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 25,
+        "users": 4500000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 33,
+        "users": 5940000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 28,
+        "users": 5040000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 11,
+        "users": 1980000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 3,
+        "users": 540000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Cord-cutters & smart TV households",
+      "Movie buffs",
+      "News readers",
+      "Young parents"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 14,
+        "users": 2516471
+      },
+      "delhiNcr": {
+        "pct": 13.4,
+        "users": 2407059
+      },
+      "bengaluru": {
+        "pct": 9.1,
+        "users": 1641176
+      },
+      "hyderabad": {
+        "pct": 6.1,
+        "users": 1094118
+      },
+      "chennai": {
+        "pct": 4.9,
+        "users": 875294
+      },
+      "pune": {
+        "pct": 4.9,
+        "users": 875294
+      },
+      "kolkata": {
+        "pct": 4.3,
+        "users": 765882
+      },
+      "ahmedabad": {
+        "pct": 5.5,
+        "users": 984706
+      }
+    },
+    "top8MetroSharePct": 62,
+    "top8MetroUsers": 11160000,
+    "restOfIndiaSharePct": 38,
+    "restOfIndiaUsers": 6840000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "CTV Smart TV app (normalized casing variant \"Jiotv+\")",
+        "confidence": "Medium"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV ad-serving formats (Video/Display capabilities)",
+        "confidence": "Medium"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Multi-language live TV & OTT aggregator bouquet",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Telco CTV aggregator floor (~76% of ₹165 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Medium"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "JioFiber CTV family household co-viewing estimation",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "JioFiber CTV family household co-viewing estimation",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "FTTH broadband household skew (Upper-Middle & Middle)",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "JioFiber FTTH city rollout concentrated in Top-8 metros (62%)",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Medium",
+      "flags": [
+        "Casing variant normalized (\"Jiotv+\")",
+        "Cross-screen MAU warning: identical 18M MAU reported on OTT and CTV rows"
+      ],
+      "siblingPropertyIds": [
+        "jiotv-plus-ott",
+        "jio-set-top-box-ctv"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "browsehere-ctv",
+    "name": "BrowseHere",
+    "displayLabel": "BrowseHere (Excluded)",
+    "subtitle": "Generic CTV Web Browser Utility (from \"Browser TV Web - BrowseHere\")",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 14,
+        "property_name": "Browser TV Web - BrowseHere",
+        "type": "CTV",
+        "cpm_inr": 220,
+        "monthly_users": 3000000
+      }
+    ],
+    "environments": [
+      "CTV"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Display",
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "Top 8 metros"
+    ],
+    "contentCategories": [
+      "Utilities"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cpmInr": 220,
+    "floorCpmInr": 165,
+    "totalIndiaReach": 3000000,
+    "gender": {
+      "male": {
+        "pct": 68,
+        "users": 2040000
+      },
+      "female": {
+        "pct": 26,
+        "users": 780000
+      },
+      "unknown": {
+        "pct": 6,
+        "users": 180000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 24,
+        "users": 720000
+      },
+      "25–34": {
+        "pct": 38,
+        "users": 1140000
+      },
+      "35–44": {
+        "pct": 23,
+        "users": 690000
+      },
+      "45–54": {
+        "pct": 10,
+        "users": 300000
+      },
+      "55+": {
+        "pct": 5,
+        "users": 150000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 22,
+        "users": 660000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 33,
+        "users": 990000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 30,
+        "users": 900000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 11,
+        "users": 330000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 4,
+        "users": 120000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Cord-cutters & smart TV households"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 13.2,
+        "users": 396000
+      },
+      "delhiNcr": {
+        "pct": 14.4,
+        "users": 432000
+      },
+      "bengaluru": {
+        "pct": 9,
+        "users": 270000
+      },
+      "hyderabad": {
+        "pct": 6,
+        "users": 180000
+      },
+      "chennai": {
+        "pct": 4.8,
+        "users": 144000
+      },
+      "pune": {
+        "pct": 4.8,
+        "users": 144000
+      },
+      "kolkata": {
+        "pct": 4.2,
+        "users": 126000
+      },
+      "ahmedabad": {
+        "pct": 3.6,
+        "users": 108000
+      }
+    },
+    "top8MetroSharePct": 60,
+    "top8MetroUsers": 1800000,
+    "restOfIndiaSharePct": 40,
+    "restOfIndiaUsers": 1200000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Android TV / TCL browser utility",
+        "confidence": "Low"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV ad-serving formats (Video/Display capabilities)",
+        "confidence": "Low"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Low"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Generic English browser UI",
+        "confidence": "Medium"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Nominal 75% floor of ₹220 rate card",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Low"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "CTV browser utility estimation",
+        "confidence": "Low"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "CTV browser utility estimation",
+        "confidence": "Low"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Smart TV household baseline",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Low"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Urban smart TV footprint",
+        "confidence": "Low"
+      }
+    },
+    "quality": {
+      "status": "excluded",
+      "overallConfidence": "Low",
+      "flags": [
+        "Excluded: Non-brand-safe browser utility",
+        "No verified Indian publisher inventory"
+      ],
+      "exclusionReason": "Generic smart-TV web browser utility rather than a curated Indian content publisher; fails brand-safety and content-adjacencies standards for CTV media buying.",
+      "indianRelevance": "Non-Indian / Unsuitable"
+    }
+  },
+  {
+    "id": "tcl-channel-ctv",
+    "name": "TCL Channel",
+    "displayLabel": "TCL Channel",
+    "subtitle": "TCL Smart TV FAST App (normalized from \"TCL CHANNEL\")",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 15,
+        "property_name": "TCL CHANNEL",
+        "type": "CTV",
+        "cpm_inr": 220,
+        "monthly_users": 3500000
+      }
+    ],
+    "environments": [
+      "CTV"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka",
+      "Tamil Nadu"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "News",
+      "Kids",
+      "Music"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cpmInr": 220,
+    "floorCpmInr": 165,
+    "totalIndiaReach": 3500000,
+    "gender": {
+      "male": {
+        "pct": 53,
+        "users": 1855000
+      },
+      "female": {
+        "pct": 42,
+        "users": 1470000
+      },
+      "unknown": {
+        "pct": 5,
+        "users": 175000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 16,
+        "users": 560000
+      },
+      "25–34": {
+        "pct": 32,
+        "users": 1120000
+      },
+      "35–44": {
+        "pct": 26,
+        "users": 910000
+      },
+      "45–54": {
+        "pct": 16,
+        "users": 560000
+      },
+      "55+": {
+        "pct": 10,
+        "users": 350000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 22,
+        "users": 770000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 34,
+        "users": 1190000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 29,
+        "users": 1015000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 11,
+        "users": 385000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 4,
+        "users": 140000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Cord-cutters & smart TV households",
+      "Movie buffs"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 13.5,
+        "users": 470971
+      },
+      "delhiNcr": {
+        "pct": 15.3,
+        "users": 535194
+      },
+      "bengaluru": {
+        "pct": 10.4,
+        "users": 363932
+      },
+      "hyderabad": {
+        "pct": 6.1,
+        "users": 214078
+      },
+      "chennai": {
+        "pct": 4.9,
+        "users": 171262
+      },
+      "pune": {
+        "pct": 4.9,
+        "users": 171262
+      },
+      "kolkata": {
+        "pct": 4.3,
+        "users": 149854
+      },
+      "ahmedabad": {
+        "pct": 3.7,
+        "users": 128447
+      }
+    },
+    "top8MetroSharePct": 63,
+    "top8MetroUsers": 2205000,
+    "restOfIndiaSharePct": 37,
+    "restOfIndiaUsers": 1295000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "TCL Google TV / Android TV OEM launcher",
+        "confidence": "Low"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV ad-serving formats (Video/Display capabilities)",
+        "confidence": "Low"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Low"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Global/India FAST channels predominantly English with select Hindi feeds",
+        "confidence": "Low"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "OEM FAST CTV floor (~75% of ₹220 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Low"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Budget-to-mid Smart TV OEM household profile",
+        "confidence": "Low"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Budget-to-mid Smart TV OEM household profile",
+        "confidence": "Low"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Mid-tier smart TV buyer household distribution",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Low"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Smart TV urban broadband penetration (63% Top-8 metros)",
+        "confidence": "Low"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Low",
+      "flags": [
+        "Global OEM FAST channel mix (limited Indian vernacular verification)",
+        "All-caps normalized"
+      ],
+      "indianRelevance": "Niche / Global in India"
+    }
+  },
+  {
+    "id": "jio-set-top-box-ctv",
+    "name": "Jio Set-Top Box",
+    "displayLabel": "Jio Set-Top Box (CTV)",
+    "subtitle": "JioFiber STB Home-Screen & Video (normalized from \"Jio Setup Box\")",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 16,
+        "property_name": "Jio Setup Box",
+        "type": "CTV",
+        "cpm_inr": 165,
+        "monthly_users": 15000000
+      }
+    ],
+    "environments": [
+      "CTV"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Video",
+      "Display"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Gujarat",
+      "Karnataka",
+      "Uttar Pradesh"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "News",
+      "Sports",
+      "Kids",
+      "Regional"
+    ],
+    "languages": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi",
+      "Gujarati",
+      "Punjabi"
+    ],
+    "cpmInr": 165,
+    "floorCpmInr": 125,
+    "totalIndiaReach": 15000000,
+    "gender": {
+      "male": {
+        "pct": 51,
+        "users": 7650000
+      },
+      "female": {
+        "pct": 45,
+        "users": 6750000
+      },
+      "unknown": {
+        "pct": 4,
+        "users": 600000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 14,
+        "users": 2100000
+      },
+      "25–34": {
+        "pct": 29,
+        "users": 4350000
+      },
+      "35–44": {
+        "pct": 28,
+        "users": 4200000
+      },
+      "45–54": {
+        "pct": 18,
+        "users": 2700000
+      },
+      "55+": {
+        "pct": 11,
+        "users": 1650000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 26,
+        "users": 3900000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 34,
+        "users": 5100000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 27,
+        "users": 4050000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 10,
+        "users": 1500000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 3,
+        "users": 450000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Cord-cutters & smart TV households",
+      "Young parents",
+      "Cricket fans",
+      "Auto intenders"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 13.4,
+        "users": 2009709
+      },
+      "delhiNcr": {
+        "pct": 13.4,
+        "users": 2009709
+      },
+      "bengaluru": {
+        "pct": 8.7,
+        "users": 1310680
+      },
+      "hyderabad": {
+        "pct": 5.8,
+        "users": 873786
+      },
+      "chennai": {
+        "pct": 4.7,
+        "users": 699029
+      },
+      "pune": {
+        "pct": 5.2,
+        "users": 786408
+      },
+      "kolkata": {
+        "pct": 4.1,
+        "users": 611650
+      },
+      "ahmedabad": {
+        "pct": 4.7,
+        "users": 699029
+      }
+    },
+    "top8MetroSharePct": 60,
+    "top8MetroUsers": 9000000,
+    "restOfIndiaSharePct": 40,
+    "restOfIndiaUsers": 6000000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Jio Set-Top Box (typo \"Jio Setup Box\" normalized)",
+        "confidence": "Medium"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV ad-serving formats (Video/Display capabilities)",
+        "confidence": "Medium"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Pan-India STB launcher & channel languages",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "STB native CTV floor (~76% of ₹165 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Medium"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "JioFiber Set-Top Box household co-viewing model",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "JioFiber Set-Top Box household co-viewing model",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Home fiber + STB residential subscription demographic",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "JioFiber FTTH residential urban footprint (60% Top-8 metros)",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "Medium",
+      "flags": [
+        "Name spelling normalized (\"Jio Setup Box\" -> \"Jio Set-Top Box\")"
+      ],
+      "siblingPropertyIds": [
+        "jiotv-plus-ott",
+        "jiotv-plus-ctv"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "xiaomi-tv-plus-ctv",
+    "name": "Xiaomi TV+",
+    "displayLabel": "Xiaomi TV+",
+    "subtitle": "PatchWall OEM FAST & Live TV (normalized from \"Xiaomi TV+: Watch Live TV\")",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 17,
+        "property_name": "Xiaomi TV+: Watch Live TV",
+        "type": "CTV",
+        "cpm_inr": 245,
+        "monthly_users": 5846400
+      }
+    ],
+    "environments": [
+      "CTV"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka",
+      "Tamil Nadu",
+      "Telangana"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "News",
+      "Music",
+      "Kids"
+    ],
+    "languages": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Punjabi"
+    ],
+    "cpmInr": 245,
+    "floorCpmInr": 191,
+    "totalIndiaReach": 5846400,
+    "gender": {
+      "male": {
+        "pct": 54,
+        "users": 3157056
+      },
+      "female": {
+        "pct": 42,
+        "users": 2455488
+      },
+      "unknown": {
+        "pct": 4,
+        "users": 233856
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 18,
+        "users": 1052352
+      },
+      "25–34": {
+        "pct": 36,
+        "users": 2104704
+      },
+      "35–44": {
+        "pct": 26,
+        "users": 1520064
+      },
+      "45–54": {
+        "pct": 13,
+        "users": 760032
+      },
+      "55+": {
+        "pct": 7,
+        "users": 409248
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 23,
+        "users": 1344672,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 35,
+        "users": 2046240,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 29,
+        "users": 1695456,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 10,
+        "users": 584640,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 3,
+        "users": 175392,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Cord-cutters & smart TV households",
+      "Young professionals",
+      "Movie buffs"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 15,
+        "users": 878153
+      },
+      "delhiNcr": {
+        "pct": 17,
+        "users": 992695
+      },
+      "bengaluru": {
+        "pct": 12.4,
+        "users": 725431
+      },
+      "hyderabad": {
+        "pct": 6.5,
+        "users": 381806
+      },
+      "chennai": {
+        "pct": 4.6,
+        "users": 267264
+      },
+      "pune": {
+        "pct": 4.6,
+        "users": 267264
+      },
+      "kolkata": {
+        "pct": 2,
+        "users": 114542
+      },
+      "ahmedabad": {
+        "pct": 2,
+        "users": 114541
+      }
+    },
+    "top8MetroSharePct": 64,
+    "top8MetroUsers": 3741696,
+    "restOfIndiaSharePct": 36,
+    "restOfIndiaUsers": 2104704,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Xiaomi PatchWall / Android TV OEM FAST interface",
+        "confidence": "Medium"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV ad-serving formats (Video/Display capabilities)",
+        "confidence": "Medium"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Xiaomi TV+ India channel guide (Hindi, English + select regional channels)",
+        "confidence": "Medium"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "OEM CTV FAST video floor (~78% of ₹245 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Medium"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Xiaomi/Redmi Smart TV buyer profile (young tech-forward urban households)",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Xiaomi/Redmi Smart TV buyer profile (young tech-forward urban households)",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Mid-to-upper-middle smart TV value-premium buyers",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Xiaomi Smart TV e-commerce & urban install base (64% Top-8 metros)",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "Medium",
+      "flags": [
+        "Name variant normalized"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "samsung-tv-plus-ctv",
+    "name": "Samsung TV Plus",
+    "displayLabel": "Samsung TV Plus",
+    "subtitle": "Premium OEM FAST Channels (normalized from \"SAMSUNG TV PLUS\")",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 18,
+        "property_name": "SAMSUNG TV PLUS",
+        "type": "CTV",
+        "cpm_inr": 330,
+        "monthly_users": 8000000
+      }
+    ],
+    "environments": [
+      "CTV"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka",
+      "Tamil Nadu",
+      "Telangana",
+      "Gujarat"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "News",
+      "Sports",
+      "Lifestyle",
+      "Music"
+    ],
+    "languages": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Punjabi",
+      "Bengali"
+    ],
+    "cpmInr": 330,
+    "floorCpmInr": 254,
+    "totalIndiaReach": 8000000,
+    "gender": {
+      "male": {
+        "pct": 52,
+        "users": 4160000
+      },
+      "female": {
+        "pct": 44,
+        "users": 3520000
+      },
+      "unknown": {
+        "pct": 4,
+        "users": 320000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 12,
+        "users": 960000
+      },
+      "25–34": {
+        "pct": 31,
+        "users": 2480000
+      },
+      "35–44": {
+        "pct": 29,
+        "users": 2320000
+      },
+      "45–54": {
+        "pct": 18,
+        "users": 1440000
+      },
+      "55+": {
+        "pct": 10,
+        "users": 800000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 42,
+        "users": 3360000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 34,
+        "users": 2720000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 18,
+        "users": 1440000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 5,
+        "users": 400000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 1,
+        "users": 80000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Auto intenders",
+      "Cord-cutters & smart TV households",
+      "Young professionals",
+      "Finance & investors"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 19.9,
+        "users": 1593787
+      },
+      "delhiNcr": {
+        "pct": 19.2,
+        "users": 1534757
+      },
+      "bengaluru": {
+        "pct": 14.8,
+        "users": 1180583
+      },
+      "hyderabad": {
+        "pct": 7.4,
+        "users": 590291
+      },
+      "chennai": {
+        "pct": 5.2,
+        "users": 413204
+      },
+      "pune": {
+        "pct": 5.2,
+        "users": 413204
+      },
+      "kolkata": {
+        "pct": 2.2,
+        "users": 177087
+      },
+      "ahmedabad": {
+        "pct": 2.2,
+        "users": 177087
+      }
+    },
+    "top8MetroSharePct": 76,
+    "top8MetroUsers": 6080000,
+    "restOfIndiaSharePct": 24,
+    "restOfIndiaUsers": 1920000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Samsung Tizen OS built-in FAST platform",
+        "confidence": "Medium"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV ad-serving formats (Video/Display capabilities)",
+        "confidence": "Medium"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Samsung TV Plus India 100+ FAST channel lineup",
+        "confidence": "Medium"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "Low",
+        "sourceNote": "Rate-card CPM ₹330 is 50% above CTV median (₹220)."
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Premium OEM CTV floor (~77% of ₹330 rate card = ₹254; flagged above ₹250)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Medium"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Premium Samsung Smart TV household profile (affluent, metro-heavy)",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Premium Samsung Smart TV household profile (affluent, metro-heavy)",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Samsung 4K/QLED TV ownership strongly correlates with ₹1L+ households",
+        "confidence": "High"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Samsung mid/premium Smart TV urban concentration (76% Top-8 metros)",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Medium",
+      "flags": [
+        "CPM Outlier (High): ₹330 vs ₹220 CTV median (+50%)",
+        "All-caps name normalized"
+      ],
+      "cpmOutlier": {
+        "isOutlier": true,
+        "direction": "high",
+        "categoryMedian": 220,
+        "note": "Rate-card CPM ₹330 is 50% above CTV median (₹220)."
+      },
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "zee5-ctv",
+    "name": "ZEE5 (CTV)",
+    "displayLabel": "ZEE5 (CTV)",
+    "subtitle": "Connected TV App (normalized from \"ZEE5: Movies, TV Shows, Series\")",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 19,
+        "property_name": "ZEE5: Movies, TV Shows, Series",
+        "type": "CTV",
+        "cpm_inr": 235,
+        "monthly_users": 7500000
+      }
+    ],
+    "environments": [
+      "CTV",
+      "OTT"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "West Bengal",
+      "Gujarat"
+    ],
+    "contentCategories": [
+      "Entertainment",
+      "Regional",
+      "Music"
+    ],
+    "languages": [
+      "Hindi",
+      "English",
+      "Marathi",
+      "Tamil",
+      "Telugu",
+      "Bengali",
+      "Gujarati",
+      "Punjabi"
+    ],
+    "cpmInr": 235,
+    "floorCpmInr": 181,
+    "totalIndiaReach": 7500000,
+    "gender": {
+      "male": {
+        "pct": 46,
+        "users": 3450000
+      },
+      "female": {
+        "pct": 50,
+        "users": 3750000
+      },
+      "unknown": {
+        "pct": 4,
+        "users": 300000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 14,
+        "users": 1050000
+      },
+      "25–34": {
+        "pct": 31,
+        "users": 2325000
+      },
+      "35–44": {
+        "pct": 28,
+        "users": 2100000
+      },
+      "45–54": {
+        "pct": 17,
+        "users": 1275000
+      },
+      "55+": {
+        "pct": 10,
+        "users": 750000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 28,
+        "users": 2100000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 35,
+        "users": 2625000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 26,
+        "users": 1950000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 9,
+        "users": 675000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 2,
+        "users": 150000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Movie buffs",
+      "Regional drama viewers",
+      "Cord-cutters & smart TV households"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 15.9,
+        "users": 1191667
+      },
+      "delhiNcr": {
+        "pct": 15.3,
+        "users": 1145833
+      },
+      "bengaluru": {
+        "pct": 9.2,
+        "users": 687500
+      },
+      "hyderabad": {
+        "pct": 6.1,
+        "users": 458333
+      },
+      "chennai": {
+        "pct": 4.9,
+        "users": 366667
+      },
+      "pune": {
+        "pct": 4.9,
+        "users": 366667
+      },
+      "kolkata": {
+        "pct": 6.1,
+        "users": 458333
+      },
+      "ahmedabad": {
+        "pct": 3.7,
+        "users": 275000
+      }
+    },
+    "top8MetroSharePct": 66,
+    "top8MetroUsers": 4950000,
+    "restOfIndiaSharePct": 34,
+    "restOfIndiaUsers": 2550000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Smart TV OS app (Android TV, Samsung Tizen, LG webOS)",
+        "confidence": "Medium"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV/OTT ad-serving formats (Video/Display capabilities)",
+        "confidence": "Medium"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "ZEE5 Smart TV multi-language pack",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "CTV video floor (~77% of ₹235 CTV rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Medium"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Living-room family GEC & regional cinema CTV co-viewing curve",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Living-room family GEC & regional cinema CTV co-viewing curve",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Smart TV GEC household income curve (Upper-Middle & Premium)",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "CTV broadband household index weighted toward Mumbai, Delhi & Kolkata",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "Medium",
+      "flags": [
+        "Name variant normalized",
+        "Cross-screen sibling: ZEE5 (OTT) maintained separately"
+      ],
+      "siblingPropertyIds": [
+        "zee5-ott"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "movieark-ctv",
+    "name": "MovieArk",
+    "displayLabel": "MovieArk",
+    "subtitle": "CTV FAST Movie App (normalized from \"MovieArk: Stream Movies & Live\")",
+    "originalType": "CTV",
+    "sources": [
+      {
+        "rowNumber": 20,
+        "property_name": "MovieArk: Stream Movies & Live",
+        "type": "CTV",
+        "cpm_inr": 220,
+        "monthly_users": 1245600
+      }
+    ],
+    "environments": [
+      "CTV"
+    ],
+    "platforms": [
+      "CTV / Smart TV"
+    ],
+    "mediaTypes": [
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka"
+    ],
+    "contentCategories": [
+      "Entertainment"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cpmInr": 220,
+    "floorCpmInr": 161,
+    "totalIndiaReach": 1245600,
+    "gender": {
+      "male": {
+        "pct": 57,
+        "users": 709992
+      },
+      "female": {
+        "pct": 38,
+        "users": 473328
+      },
+      "unknown": {
+        "pct": 5,
+        "users": 62280
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 19,
+        "users": 236664
+      },
+      "25–34": {
+        "pct": 34,
+        "users": 423504
+      },
+      "35–44": {
+        "pct": 25,
+        "users": 311400
+      },
+      "45–54": {
+        "pct": 14,
+        "users": 174384
+      },
+      "55+": {
+        "pct": 8,
+        "users": 99648
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 20,
+        "users": 249120,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 31,
+        "users": 386136,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 31,
+        "users": 386136,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 13,
+        "users": 161928,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 5,
+        "users": 62280,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Movie buffs",
+      "Cord-cutters & smart TV households"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 14.9,
+        "users": 186217
+      },
+      "delhiNcr": {
+        "pct": 16.3,
+        "users": 202410
+      },
+      "bengaluru": {
+        "pct": 14.3,
+        "users": 178121
+      },
+      "hyderabad": {
+        "pct": 6.5,
+        "users": 80964
+      },
+      "chennai": {
+        "pct": 4.6,
+        "users": 56675
+      },
+      "pune": {
+        "pct": 4.6,
+        "users": 56675
+      },
+      "kolkata": {
+        "pct": 1.9,
+        "users": 24289
+      },
+      "ahmedabad": {
+        "pct": 1.9,
+        "users": 24289
+      }
+    },
+    "top8MetroSharePct": 65,
+    "top8MetroUsers": 809640,
+    "restOfIndiaSharePct": 35,
+    "restOfIndiaUsers": 435960,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Android TV / CTV app",
+        "confidence": "Low"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from CTV ad-serving formats (Video/Display capabilities)",
+        "confidence": "Low"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Low"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Predominantly English / Western public-domain catalog",
+        "confidence": "Medium"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Long-tail CTV FAST floor (~73% of ₹220 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Low"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Free English movie FAST app estimation",
+        "confidence": "Low"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Free English movie FAST app estimation",
+        "confidence": "Low"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Urban English FAST viewer curve",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Low"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "English CTV app metro bias (65% Top-8 metros)",
+        "confidence": "Low"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Low",
+      "flags": [
+        "Global catalog FAST app (minimal Indian local content)"
+      ],
+      "indianRelevance": "Niche / Global in India"
+    }
+  },
+  {
+    "id": "moneycontrol-web",
+    "name": "Moneycontrol",
+    "displayLabel": "moneycontrol.com",
+    "subtitle": "Business, Markets & Personal Finance Portal",
+    "originalType": "Web",
+    "sources": [
+      {
+        "rowNumber": 21,
+        "property_name": "moneycontrol.com",
+        "type": "Web",
+        "cpm_inr": 85,
+        "monthly_users": 44860000
+      }
+    ],
+    "environments": [
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "mediaTypes": [
+      "Display",
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka",
+      "Gujarat",
+      "Telangana",
+      "Tamil Nadu",
+      "West Bengal"
+    ],
+    "contentCategories": [
+      "Finance",
+      "News",
+      "Utilities"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Gujarati"
+    ],
+    "cpmInr": 85,
+    "floorCpmInr": 60,
+    "totalIndiaReach": 44860000,
+    "gender": {
+      "male": {
+        "pct": 74,
+        "users": 33196400
+      },
+      "female": {
+        "pct": 24,
+        "users": 10766400
+      },
+      "unknown": {
+        "pct": 2,
+        "users": 897200
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 11,
+        "users": 4934600
+      },
+      "25–34": {
+        "pct": 36,
+        "users": 16149600
+      },
+      "35–44": {
+        "pct": 28,
+        "users": 12560800
+      },
+      "45–54": {
+        "pct": 16,
+        "users": 7177600
+      },
+      "55+": {
+        "pct": 9,
+        "users": 4037400
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 41,
+        "users": 18392600,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 33,
+        "users": 14803800,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 19,
+        "users": 8523400,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 5,
+        "users": 2243000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 2,
+        "users": 897200,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Finance & investors",
+      "Auto intenders",
+      "Young professionals"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 19.8,
+        "users": 8900224
+      },
+      "delhiNcr": {
+        "pct": 14.7,
+        "users": 6603392
+      },
+      "bengaluru": {
+        "pct": 11.5,
+        "users": 5167872
+      },
+      "hyderabad": {
+        "pct": 5.1,
+        "users": 2296832
+      },
+      "chennai": {
+        "pct": 3.8,
+        "users": 1722624
+      },
+      "pune": {
+        "pct": 4.5,
+        "users": 2009728
+      },
+      "kolkata": {
+        "pct": 2.6,
+        "users": 1148416
+      },
+      "ahmedabad": {
+        "pct": 1.9,
+        "users": 861312
+      }
+    },
+    "top8MetroSharePct": 64,
+    "top8MetroUsers": 28710400,
+    "restOfIndiaSharePct": 36,
+    "restOfIndiaUsers": 16149600,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Web & mWeb portal (CSV type: Web)",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Verified site editions: English primary, Hindi & Gujarati editions",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Premium finance web display/outstream floor (~71% of ₹85 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Indian retail investor & equity market web telemetry (strong male 25-44 affluent skew)",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Indian retail investor & equity market web telemetry (strong male 25-44 affluent skew)",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Active equity/mutual-fund audience skews strongly ₹60K–₹1L+ HHI",
+        "confidence": "High"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Financial hub bias: Mumbai (31%), Delhi NCR (23%), Bengaluru (18%)",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "newsbytesapp-web",
+    "name": "NewsBytes",
+    "displayLabel": "newsbytesapp.com",
+    "subtitle": "Structured Digital News Portal",
+    "originalType": "Web",
+    "sources": [
+      {
+        "rowNumber": 22,
+        "property_name": "newsbytesapp.com",
+        "type": "Web",
+        "cpm_inr": 80,
+        "monthly_users": 15000000
+      }
+    ],
+    "environments": [
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "mediaTypes": [
+      "Display"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Delhi NCR",
+      "Maharashtra",
+      "Karnataka",
+      "Telangana"
+    ],
+    "contentCategories": [
+      "News",
+      "Lifestyle",
+      "Education",
+      "Sports"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cpmInr": 80,
+    "floorCpmInr": 56,
+    "totalIndiaReach": 15000000,
+    "gender": {
+      "male": {
+        "pct": 59,
+        "users": 8850000
+      },
+      "female": {
+        "pct": 38,
+        "users": 5700000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 450000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 28,
+        "users": 4200000
+      },
+      "25–34": {
+        "pct": 39,
+        "users": 5850000
+      },
+      "35–44": {
+        "pct": 20,
+        "users": 3000000
+      },
+      "45–54": {
+        "pct": 9,
+        "users": 1350000
+      },
+      "55+": {
+        "pct": 4,
+        "users": 600000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 21,
+        "users": 3150000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 31,
+        "users": 4650000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 31,
+        "users": 4650000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 13,
+        "users": 1950000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 4,
+        "users": 600000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "News readers",
+      "Young professionals",
+      "Students & exam prep"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 13.1,
+        "users": 1966500
+      },
+      "delhiNcr": {
+        "pct": 14.2,
+        "users": 2137500
+      },
+      "bengaluru": {
+        "pct": 12.5,
+        "users": 1881000
+      },
+      "hyderabad": {
+        "pct": 5.7,
+        "users": 855000
+      },
+      "chennai": {
+        "pct": 4,
+        "users": 598500
+      },
+      "pune": {
+        "pct": 4,
+        "users": 598500
+      },
+      "kolkata": {
+        "pct": 1.7,
+        "users": 256500
+      },
+      "ahmedabad": {
+        "pct": 1.7,
+        "users": 256500
+      }
+    },
+    "top8MetroSharePct": 57,
+    "top8MetroUsers": 8550000,
+    "restOfIndiaSharePct": 43,
+    "restOfIndiaUsers": 6450000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Web & mWeb (Display ad units)",
+        "confidence": "Medium"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "Medium"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Verified website editions: English & Hindi",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Mid-tier web display floor (~70% of ₹80 rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Medium"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Short-format English/Hindi digital news reader benchmark",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Short-format English/Hindi digital news reader benchmark",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Young urban white-collar & UPSC/exam-reader mix",
+        "confidence": "Low"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "English-first urban readership (57% Top-8 metros)",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Medium",
+      "flags": [
+        "Traffic variance notice: 15M Web MAU appears elevated vs public third-party estimates"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "cricbuzz-web",
+    "name": "Cricbuzz",
+    "displayLabel": "cricbuzz.com",
+    "subtitle": "Live Cricket Scores, News & Match Commentary",
+    "originalType": "Web",
+    "sources": [
+      {
+        "rowNumber": 23,
+        "property_name": "cricbuzz.com",
+        "type": "Web",
+        "cpm_inr": 70,
+        "monthly_users": 60000000
+      }
+    ],
+    "environments": [
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "mediaTypes": [
+      "Display",
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Maharashtra",
+      "Delhi NCR",
+      "Karnataka",
+      "Tamil Nadu",
+      "Gujarat",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "contentCategories": [
+      "Sports",
+      "News"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Bengali",
+      "Marathi"
+    ],
+    "cpmInr": 70,
+    "floorCpmInr": 50,
+    "totalIndiaReach": 60000000,
+    "gender": {
+      "male": {
+        "pct": 81,
+        "users": 48600000
+      },
+      "female": {
+        "pct": 17,
+        "users": 10200000
+      },
+      "unknown": {
+        "pct": 2,
+        "users": 1200000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 29,
+        "users": 17400000
+      },
+      "25–34": {
+        "pct": 38,
+        "users": 22800000
+      },
+      "35–44": {
+        "pct": 20,
+        "users": 12000000
+      },
+      "45–54": {
+        "pct": 9,
+        "users": 5400000
+      },
+      "55+": {
+        "pct": 4,
+        "users": 2400000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 17,
+        "users": 10200000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 28,
+        "users": 16800000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 34,
+        "users": 20400000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 15,
+        "users": 9000000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 6,
+        "users": 3600000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Cricket fans",
+      "Auto intenders",
+      "Gaming enthusiasts",
+      "Young professionals"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 9.2,
+        "users": 5544000
+      },
+      "delhiNcr": {
+        "pct": 9.7,
+        "users": 5808000
+      },
+      "bengaluru": {
+        "pct": 7,
+        "users": 4224000
+      },
+      "hyderabad": {
+        "pct": 4.4,
+        "users": 2640000
+      },
+      "chennai": {
+        "pct": 4.4,
+        "users": 2640000
+      },
+      "pune": {
+        "pct": 3.5,
+        "users": 2112000
+      },
+      "kolkata": {
+        "pct": 3.1,
+        "users": 1848000
+      },
+      "ahmedabad": {
+        "pct": 2.6,
+        "users": 1584000
+      }
+    },
+    "top8MetroSharePct": 44,
+    "top8MetroUsers": 26400000,
+    "restOfIndiaSharePct": 56,
+    "restOfIndiaUsers": 33600000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Web & mWeb (Display + pre-roll/outstream video)",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Verified Cricbuzz web editions: English, Hindi, Tamil, Telugu, Kannada, Bengali, Marathi",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "High-volume sports web floor (~71% of ₹70 flat rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Indian cricket portal benchmark (pronounced ~81% male 18-34 skew)",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Indian cricket portal benchmark (pronounced ~81% male 18-34 skew)",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Broad pan-India male sports enthusiast distribution",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Pan-India IPL/bilateral cricket reach (44% Top-8 metros, 56% tier-2/3)",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Flat-rate Web cluster (₹70 placeholder CPM)"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "navbharattimes-web",
+    "name": "Navbharat Times",
+    "displayLabel": "navbharattimes.indiatimes.com",
+    "subtitle": "Times Group Hindi News & City Portal",
+    "originalType": "Web",
+    "sources": [
+      {
+        "rowNumber": 24,
+        "property_name": "navbharattimes.indiatimes.com",
+        "type": "Web",
+        "cpm_inr": 70,
+        "monthly_users": 40000000
+      }
+    ],
+    "environments": [
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "mediaTypes": [
+      "Display",
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Delhi NCR",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Rajasthan"
+    ],
+    "contentCategories": [
+      "News",
+      "Lifestyle",
+      "Entertainment",
+      "Finance"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "cpmInr": 70,
+    "floorCpmInr": 50,
+    "totalIndiaReach": 40000000,
+    "gender": {
+      "male": {
+        "pct": 61,
+        "users": 24400000
+      },
+      "female": {
+        "pct": 36,
+        "users": 14400000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 1200000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 16,
+        "users": 6400000
+      },
+      "25–34": {
+        "pct": 31,
+        "users": 12400000
+      },
+      "35–44": {
+        "pct": 27,
+        "users": 10800000
+      },
+      "45–54": {
+        "pct": 17,
+        "users": 6800000
+      },
+      "55+": {
+        "pct": 9,
+        "users": 3600000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 14,
+        "users": 5600000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 24,
+        "users": 9600000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 35,
+        "users": 14000000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 19,
+        "users": 7600000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 8,
+        "users": 3200000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "News readers",
+      "Auto intenders",
+      "Young parents"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 8.4,
+        "users": 3364486
+      },
+      "delhiNcr": {
+        "pct": 19.3,
+        "users": 7738318
+      },
+      "bengaluru": {
+        "pct": 2.9,
+        "users": 1177570
+      },
+      "hyderabad": {
+        "pct": 2.1,
+        "users": 841121
+      },
+      "chennai": {
+        "pct": 0.8,
+        "users": 336449
+      },
+      "pune": {
+        "pct": 3.8,
+        "users": 1514019
+      },
+      "kolkata": {
+        "pct": 3.4,
+        "users": 1345794
+      },
+      "ahmedabad": {
+        "pct": 4.2,
+        "users": 1682243
+      }
+    },
+    "top8MetroSharePct": 45,
+    "top8MetroUsers": 18000000,
+    "restOfIndiaSharePct": 55,
+    "restOfIndiaUsers": 22000000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Web & mWeb (Display + outstream video)",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Verified Hindi news portal",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Hindi news web floor (~71% of ₹70 flat rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Times Internet Hindi metro + HSM news readership profile",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Times Internet Hindi metro + HSM news readership profile",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Urban-to-semi-urban Hindi middle-class readership",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Strong Delhi NCR (46% of metro share) & Mumbai Hindi readership",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Flat-rate Web cluster (₹70 placeholder CPM)"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "learncbse-web",
+    "name": "LearnCBSE",
+    "displayLabel": "learncbse.in",
+    "subtitle": "NCERT Solutions & CBSE K-12 Study Portal",
+    "originalType": "Web",
+    "sources": [
+      {
+        "rowNumber": 25,
+        "property_name": "learncbse.in",
+        "type": "Web",
+        "cpm_inr": 70,
+        "monthly_users": 10000000
+      }
+    ],
+    "environments": [
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "mediaTypes": [
+      "Display"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Delhi NCR",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Karnataka",
+      "Tamil Nadu",
+      "Rajasthan"
+    ],
+    "contentCategories": [
+      "Education",
+      "Utilities"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cpmInr": 70,
+    "floorCpmInr": 48,
+    "totalIndiaReach": 10000000,
+    "gender": {
+      "male": {
+        "pct": 52,
+        "users": 5200000
+      },
+      "female": {
+        "pct": 45,
+        "users": 4500000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 300000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 54,
+        "users": 5400000
+      },
+      "25–34": {
+        "pct": 15,
+        "users": 1500000
+      },
+      "35–44": {
+        "pct": 19,
+        "users": 1900000
+      },
+      "45–54": {
+        "pct": 10,
+        "users": 1000000
+      },
+      "55+": {
+        "pct": 2,
+        "users": 200000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 13,
+        "users": 1300000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 25,
+        "users": 2500000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 36,
+        "users": 3600000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 19,
+        "users": 1900000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 7,
+        "users": 700000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "Students & exam prep",
+      "Young parents",
+      "Gaming enthusiasts"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 6.1,
+        "users": 610309
+      },
+      "delhiNcr": {
+        "pct": 11.1,
+        "users": 1106186
+      },
+      "bengaluru": {
+        "pct": 5,
+        "users": 495876
+      },
+      "hyderabad": {
+        "pct": 3.8,
+        "users": 381443
+      },
+      "chennai": {
+        "pct": 3.1,
+        "users": 305155
+      },
+      "pune": {
+        "pct": 3.1,
+        "users": 305155
+      },
+      "kolkata": {
+        "pct": 2.7,
+        "users": 267010
+      },
+      "ahmedabad": {
+        "pct": 2.3,
+        "users": 228866
+      }
+    },
+    "top8MetroSharePct": 37,
+    "top8MetroUsers": 3700000,
+    "restOfIndiaSharePct": 63,
+    "restOfIndiaUsers": 6300000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Web & mWeb (Display ad inventory)",
+        "confidence": "Medium"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "Medium"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "Medium"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "English & Hindi NCERT solutions",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Education web display floor (~69% of ₹70 flat rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "Medium"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "K-12 & NCERT portal telemetry (heavy 18-24 student + 35-44 parent bimodal curve)",
+        "confidence": "Medium"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "K-12 & NCERT portal telemetry (heavy 18-24 student + 35-44 parent bimodal curve)",
+        "confidence": "Medium"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Broad pan-India CBSE student & parent household mix",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "Medium"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Pan-India CBSE school network (37% Top-8 metros, 63% tier-2/3 towns)",
+        "confidence": "Medium"
+      }
+    },
+    "quality": {
+      "status": "flagged",
+      "overallConfidence": "Medium",
+      "flags": [
+        "Flat-rate Web cluster (₹70 placeholder CPM)",
+        "Under-18 student traffic caveats apply; adult 18+ bands shown"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "hindustantimes-web",
+    "name": "Hindustan Times",
+    "displayLabel": "hindustantimes.com",
+    "subtitle": "National English News & Lifestyle Portal",
+    "originalType": "Web",
+    "sources": [
+      {
+        "rowNumber": 26,
+        "property_name": "hindustantimes.com",
+        "type": "Web",
+        "cpm_inr": 70,
+        "monthly_users": 60000000
+      }
+    ],
+    "environments": [
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "mediaTypes": [
+      "Display",
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Delhi NCR",
+      "Maharashtra",
+      "Karnataka",
+      "Punjab",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "contentCategories": [
+      "News",
+      "Lifestyle",
+      "Entertainment",
+      "Sports",
+      "Finance"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cpmInr": 70,
+    "floorCpmInr": 50,
+    "totalIndiaReach": 60000000,
+    "gender": {
+      "male": {
+        "pct": 56,
+        "users": 33600000
+      },
+      "female": {
+        "pct": 42,
+        "users": 25200000
+      },
+      "unknown": {
+        "pct": 2,
+        "users": 1200000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 17,
+        "users": 10200000
+      },
+      "25–34": {
+        "pct": 34,
+        "users": 20400000
+      },
+      "35–44": {
+        "pct": 26,
+        "users": 15600000
+      },
+      "45–54": {
+        "pct": 14,
+        "users": 8400000
+      },
+      "55+": {
+        "pct": 9,
+        "users": 5400000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 31,
+        "users": 18600000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 34,
+        "users": 20400000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 24,
+        "users": 14400000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 8,
+        "users": 4800000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 3,
+        "users": 1800000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "News readers",
+      "Young professionals",
+      "Auto intenders",
+      "Finance & investors"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 14.2,
+        "users": 8523529
+      },
+      "delhiNcr": {
+        "pct": 20.4,
+        "users": 12229412
+      },
+      "bengaluru": {
+        "pct": 9.9,
+        "users": 5929412
+      },
+      "hyderabad": {
+        "pct": 6.2,
+        "users": 3705882
+      },
+      "chennai": {
+        "pct": 4.3,
+        "users": 2594118
+      },
+      "pune": {
+        "pct": 4.3,
+        "users": 2594117
+      },
+      "kolkata": {
+        "pct": 1.9,
+        "users": 1111765
+      },
+      "ahmedabad": {
+        "pct": 1.9,
+        "users": 1111765
+      }
+    },
+    "top8MetroSharePct": 63,
+    "top8MetroUsers": 37800000,
+    "restOfIndiaSharePct": 37,
+    "restOfIndiaUsers": 22200000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Web & mWeb (Display + video)",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Verified English publication",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Tier-1 English news web floor (~71% of ₹70 flat rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "English national broadsheet digital audience profile",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "English national broadsheet digital audience profile",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Urban English white-collar skew (Premium & Upper-Middle 65%)",
+        "confidence": "High"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Metro-heavy English readership led by Delhi NCR (33%) & Mumbai (23%)",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Flat-rate Web cluster (₹70 placeholder CPM)"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "livehindustan-web",
+    "name": "Live Hindustan",
+    "displayLabel": "livehindustan.com",
+    "subtitle": "HT Media Hindi News & Regional HSM Portal",
+    "originalType": "Web",
+    "sources": [
+      {
+        "rowNumber": 27,
+        "property_name": "livehindustan.com",
+        "type": "Web",
+        "cpm_inr": 70,
+        "monthly_users": 45000000
+      }
+    ],
+    "environments": [
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "mediaTypes": [
+      "Display",
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Delhi NCR",
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Maharashtra"
+    ],
+    "contentCategories": [
+      "News",
+      "Regional",
+      "Education",
+      "Lifestyle"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "cpmInr": 70,
+    "floorCpmInr": 49,
+    "totalIndiaReach": 45000000,
+    "gender": {
+      "male": {
+        "pct": 63,
+        "users": 28350000
+      },
+      "female": {
+        "pct": 34,
+        "users": 15300000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 1350000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 20,
+        "users": 9000000
+      },
+      "25–34": {
+        "pct": 33,
+        "users": 14850000
+      },
+      "35–44": {
+        "pct": 25,
+        "users": 11250000
+      },
+      "45–54": {
+        "pct": 14,
+        "users": 6300000
+      },
+      "55+": {
+        "pct": 8,
+        "users": 3600000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 9,
+        "users": 4050000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 19,
+        "users": 8550000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 35,
+        "users": 15750000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 26,
+        "users": 11700000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 11,
+        "users": 4950000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "News readers",
+      "Students & exam prep",
+      "Young parents"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 5,
+        "users": 2237264
+      },
+      "delhiNcr": {
+        "pct": 14,
+        "users": 6316981
+      },
+      "bengaluru": {
+        "pct": 2,
+        "users": 921226
+      },
+      "hyderabad": {
+        "pct": 1.5,
+        "users": 658019
+      },
+      "chennai": {
+        "pct": 0.6,
+        "users": 263208
+      },
+      "pune": {
+        "pct": 2.6,
+        "users": 1184434
+      },
+      "kolkata": {
+        "pct": 2.6,
+        "users": 1184434
+      },
+      "ahmedabad": {
+        "pct": 2.6,
+        "users": 1184434
+      }
+    },
+    "top8MetroSharePct": 31,
+    "top8MetroUsers": 13950000,
+    "restOfIndiaSharePct": 69,
+    "restOfIndiaUsers": 31050000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Web & mWeb (Display + outstream video)",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Verified Hindi news site",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "HSM Hindi news web floor (~70% of ₹70 flat rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Hindi heartland (UP/Bihar/Uttarakhand/Delhi NCR) digital news profile",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Hindi heartland (UP/Bihar/Uttarakhand/Delhi NCR) digital news profile",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Tier-2/3 HSM mass household income curve",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "69% non-metro HSM reach; Delhi NCR leads Top-8 metro share (48%)",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Flat-rate Web cluster (₹70 placeholder CPM)"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "jagran-web",
+    "name": "Dainik Jagran",
+    "displayLabel": "jagran.com",
+    "subtitle": "Hindi News, Education & Regional Portal",
+    "originalType": "Web",
+    "sources": [
+      {
+        "rowNumber": 28,
+        "property_name": "jagran.com",
+        "type": "Web",
+        "cpm_inr": 70,
+        "monthly_users": 50000000
+      }
+    ],
+    "environments": [
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "mediaTypes": [
+      "Display",
+      "Video"
+    ],
+    "geographyScope": "National",
+    "geographies": [
+      "National",
+      "Top 8 metros",
+      "Delhi NCR",
+      "Uttar Pradesh",
+      "Punjab",
+      "Rajasthan",
+      "Maharashtra"
+    ],
+    "contentCategories": [
+      "News",
+      "Regional",
+      "Education",
+      "Entertainment"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "cpmInr": 70,
+    "floorCpmInr": 49,
+    "totalIndiaReach": 50000000,
+    "gender": {
+      "male": {
+        "pct": 62,
+        "users": 31000000
+      },
+      "female": {
+        "pct": 35,
+        "users": 17500000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 1500000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 19,
+        "users": 9500000
+      },
+      "25–34": {
+        "pct": 32,
+        "users": 16000000
+      },
+      "35–44": {
+        "pct": 26,
+        "users": 13000000
+      },
+      "45–54": {
+        "pct": 15,
+        "users": 7500000
+      },
+      "55+": {
+        "pct": 8,
+        "users": 4000000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 8,
+        "users": 4000000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 18,
+        "users": 9000000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 34,
+        "users": 17000000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 28,
+        "users": 14000000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 12,
+        "users": 6000000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "News readers",
+      "Students & exam prep",
+      "Auto intenders"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 3.9,
+        "users": 1933333
+      },
+      "delhiNcr": {
+        "pct": 13.8,
+        "users": 6904762
+      },
+      "bengaluru": {
+        "pct": 1.9,
+        "users": 966667
+      },
+      "hyderabad": {
+        "pct": 1.4,
+        "users": 690476
+      },
+      "chennai": {
+        "pct": 0.6,
+        "users": 276191
+      },
+      "pune": {
+        "pct": 2.5,
+        "users": 1242857
+      },
+      "kolkata": {
+        "pct": 2.2,
+        "users": 1104762
+      },
+      "ahmedabad": {
+        "pct": 2.8,
+        "users": 1380952
+      }
+    },
+    "top8MetroSharePct": 29,
+    "top8MetroUsers": 14500000,
+    "restOfIndiaSharePct": 71,
+    "restOfIndiaUsers": 35500000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Web & mWeb (Display + outstream video)",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "National footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Verified Hindi news portal",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "HSM mass Hindi web floor (~70% of ₹70 flat rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Jagran Prakashan HSM readership profile (tier-2/3 & Delhi NCR)",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Jagran Prakashan HSM readership profile (tier-2/3 & Delhi NCR)",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "Mass Hindi heartland middle & lower-middle household profile",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "71% tier-2/3 UP/Bihar/Punjab/Haryana reach; 29% Top-8 metros",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Flat-rate Web cluster (₹70 placeholder CPM)"
+      ],
+      "indianRelevance": "Primary Indian"
+    }
+  },
+  {
+    "id": "eenadu-web",
+    "name": "Eenadu",
+    "displayLabel": "eenadu.net",
+    "subtitle": "Leading Telugu News & Regional Portal",
+    "originalType": "Web",
+    "sources": [
+      {
+        "rowNumber": 29,
+        "property_name": "eenadu.net",
+        "type": "Web",
+        "cpm_inr": 70,
+        "monthly_users": 20000000
+      }
+    ],
+    "environments": [
+      "Web/mWeb"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "mediaTypes": [
+      "Display",
+      "Video"
+    ],
+    "geographyScope": "Regional",
+    "geographies": [
+      "Top 8 metros",
+      "Telangana",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Tamil Nadu"
+    ],
+    "contentCategories": [
+      "News",
+      "Regional",
+      "Entertainment",
+      "Education"
+    ],
+    "languages": [
+      "Telugu"
+    ],
+    "cpmInr": 70,
+    "floorCpmInr": 49,
+    "totalIndiaReach": 20000000,
+    "gender": {
+      "male": {
+        "pct": 60,
+        "users": 12000000
+      },
+      "female": {
+        "pct": 37,
+        "users": 7400000
+      },
+      "unknown": {
+        "pct": 3,
+        "users": 600000
+      }
+    },
+    "age": {
+      "18–24": {
+        "pct": 16,
+        "users": 3200000
+      },
+      "25–34": {
+        "pct": 31,
+        "users": 6200000
+      },
+      "35–44": {
+        "pct": 27,
+        "users": 5400000
+      },
+      "45–54": {
+        "pct": 17,
+        "users": 3400000
+      },
+      "55+": {
+        "pct": 9,
+        "users": 1800000
+      }
+    },
+    "householdIncome": {
+      "premium": {
+        "pct": 13,
+        "users": 2600000,
+        "label": "Premium",
+        "range": "₹1,00,000+"
+      },
+      "upperMiddle": {
+        "pct": 24,
+        "users": 4800000,
+        "label": "Upper-Middle",
+        "range": "₹60,000–99,999"
+      },
+      "middle": {
+        "pct": 36,
+        "users": 7200000,
+        "label": "Middle",
+        "range": "₹30,000–59,999"
+      },
+      "lowerMiddle": {
+        "pct": 20,
+        "users": 4000000,
+        "label": "Lower-Middle",
+        "range": "₹15,000–29,999"
+      },
+      "value": {
+        "pct": 7,
+        "users": 1400000,
+        "label": "Value",
+        "range": "Under ₹15,000"
+      }
+    },
+    "affinities": [
+      "News readers",
+      "Regional drama viewers",
+      "Young parents"
+    ],
+    "metros": {
+      "mumbai": {
+        "pct": 1.5,
+        "users": 304000
+      },
+      "delhiNcr": {
+        "pct": 1.1,
+        "users": 228000
+      },
+      "bengaluru": {
+        "pct": 6.5,
+        "users": 1292000
+      },
+      "hyderabad": {
+        "pct": 23.6,
+        "users": 4712000
+      },
+      "chennai": {
+        "pct": 3.4,
+        "users": 684000
+      },
+      "pune": {
+        "pct": 1.1,
+        "users": 228000
+      },
+      "kolkata": {
+        "pct": 0.4,
+        "users": 76000
+      },
+      "ahmedabad": {
+        "pct": 0.4,
+        "users": 76000
+      }
+    },
+    "top8MetroSharePct": 38,
+    "top8MetroUsers": 7600000,
+    "restOfIndiaSharePct": 62,
+    "restOfIndiaUsers": 12400000,
+    "provenance": {
+      "identity": {
+        "status": "known",
+        "method": "Normalized directly from input CSV property_name",
+        "confidence": "High"
+      },
+      "platforms": {
+        "status": "estimated",
+        "method": "Web & mWeb (Display + video)",
+        "confidence": "High"
+      },
+      "mediaTypes": {
+        "status": "estimated",
+        "method": "Inferred from Web/mWeb ad-serving formats (Video/Display capabilities)",
+        "confidence": "High"
+      },
+      "environments": {
+        "status": "known",
+        "method": "Mapped from CSV type column (OTT / CTV / Web)",
+        "confidence": "High"
+      },
+      "geography": {
+        "status": "estimated",
+        "method": "Regional footprint derived from publisher language & market reach",
+        "confidence": "High"
+      },
+      "contentCategories": {
+        "status": "estimated",
+        "method": "Classified from publisher editorial focus, app store category & channel lineup",
+        "confidence": "High"
+      },
+      "languages": {
+        "status": "estimated",
+        "method": "Verified Telugu-only news portal",
+        "confidence": "High"
+      },
+      "cpm": {
+        "status": "known",
+        "method": "Provided in input CSV cpm_inr column (rate card)",
+        "confidence": "High"
+      },
+      "floorCpm": {
+        "status": "estimated",
+        "method": "Regional Telugu web floor (~70% of ₹70 flat rate card)",
+        "confidence": "Medium"
+      },
+      "totalReach": {
+        "status": "known",
+        "method": "Provided in input CSV monthly_users column (India MAU)",
+        "confidence": "High"
+      },
+      "gender": {
+        "status": "estimated",
+        "method": "Andhra Pradesh & Telangana Telugu news digital profile",
+        "confidence": "High"
+      },
+      "age": {
+        "status": "estimated",
+        "method": "Andhra Pradesh & Telangana Telugu news digital profile",
+        "confidence": "High"
+      },
+      "householdIncome": {
+        "status": "estimated",
+        "method": "AP/Telangana urban & semi-urban household readership",
+        "confidence": "Medium"
+      },
+      "affinities": {
+        "status": "estimated",
+        "method": "Mapped from content verticals, format co-viewing & demographic skews",
+        "confidence": "High"
+      },
+      "metroShare": {
+        "status": "estimated",
+        "method": "Hyderabad accounts for 62% of Top-8 metro reach, Bengaluru 17%, Chennai 9%",
+        "confidence": "High"
+      }
+    },
+    "quality": {
+      "status": "live",
+      "overallConfidence": "High",
+      "flags": [
+        "Flat-rate Web cluster (₹70 placeholder CPM)",
+        "Regional Telugu concentration"
+      ],
+      "indianRelevance": "Regional Indian"
+    }
+  }
+]

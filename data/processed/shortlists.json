@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sl-metro-women-video",
+    "name": "Q1 Metro Women 25-34 Video Plan",
+    "description": "High-reach Hindi & English OTT/CTV video properties under ₹250 CPM",
+    "createdAt": "2026-12-17T13:30:48.433Z",
+    "updatedAt": "2026-12-17T13:30:48.438Z",
+    "propertyIds": [
+      "jiohotstar-ott",
+      "zee5-ott",
+      "jiohotstar-ctv"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-17T14:38:28.739Z",
+  "overview": "SpendOptix Inventory Explorer starts from a 4-column CSV (property_name, type, cpm_inr, monthly_users) and enriches every field using deterministic, category-calibrated heuristics.",
+  "rules": {
+    "deduplication": "Cross-device brand duplicates in overlapping environments (e.g., aajtak.in Web + Hindi News:Aaj Tak Live TV App) are merged with an explicit cross-screen overlap discount. Distinct ad-buying formats (OTT vs CTV for JioHotstar, ZEE5, JioTV+) remain separate inventory lines.",
+    "exclusions": "Properties that primarily serve non-Indian audiences (Plex, Coolita Channel) or represent non-brand-safe browser utilities (BrowseHere) are excluded from default live planning while preserved in the Data Quality audit log.",
+    "floorCpm": "Derived per environment & tier (68%–78% of rate-card CPM), guaranteeing floorCpmInr <= cpmInr.",
+    "audienceSplits": "Gender, Age (18–55+), and Monthly Household Income bands are calibrated per property using genre, language, and device benchmarks (e.g., CTV smart-TV broadband affluence vs HSM Hindi news vs K-drama mobile). Percentages and user counts are allocated via Largest Remainder Method to sum strictly to 100% and Total India Reach.",
+    "filteredReachModel": "Combined audience reach multiplies Total India Reach by selected Geography share, Gender share, Age share, and Income share. Because marginal demographic distributions are independent estimates without cross-tabbed census panels, all multi-attribute intersections are explicitly labelled as Modelled Estimates.",
+    "multiPropertyOverlap": "Summing reach across multiple properties produces Gross Reach (with potential audience overlap), not deduplicated unique reach. The Budget Calculator reports both Gross Reach and a conservative deduplicated range."
+  }
+}

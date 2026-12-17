@@ -1,0 +1,288 @@
+{
+  "generatedAt": "2026-12-17T14:38:28.548Z",
+  "summary": {
+    "originalCsvRecords": 30,
+    "normalizedLiveRecords": 26,
+    "mergedDuplicateGroups": 1,
+    "excludedRecords": 3,
+    "flaggedLiveRecords": 12,
+    "cpmOutliersCount": 4,
+    "crossScreenSiblingsCount": 3
+  },
+  "duplicatesAndMerges": [
+    {
+      "mergedPropertyId": "aaj-tak",
+      "mergedPropertyName": "Aaj Tak",
+      "sourceRows": [
+        {
+          "rowNumber": 3,
+          "property_name": "Hindi News:Aaj Tak Live TV App",
+          "type": "OTT",
+          "cpm_inr": 110,
+          "monthly_users": 15000000
+        },
+        {
+          "rowNumber": 30,
+          "property_name": "aajtak.in",
+          "type": "Web",
+          "cpm_inr": 70,
+          "monthly_users": 70000000
+        }
+      ],
+      "action": "Merged 2 source rows into 1 unified multi-environment property",
+      "rationale": "Hindi News:Aaj Tak Live TV App (OTT/App, 15M MAU, ₹110 CPM) and aajtak.in (Web, 70M MAU, ₹70 CPM) belong to the same TV Today / Aaj Tak digital brand. Combined reach (75M) uses an assumed, unverified 2/3 app-on-web overlap (10M) because the CSV has no cross-device panel. Blended CPM (₹77) is weighted by gross surface MAU (70M/85M at ₹70 + 15M/85M at ₹110) because overlapping users still generate impressions on each surface."
+    }
+  ],
+  "crossScreenSeparations": [
+    {
+      "brand": "JioHotstar",
+      "propertyIds": [
+        "jiohotstar-ott",
+        "jiohotstar-ctv"
+      ],
+      "environments": [
+        "OTT/App/Web (₹155 CPM, 350M MAU)",
+        "CTV (₹220 CPM, 35M MAU)"
+      ],
+      "rationale": "Kept separate because mobile/web OTT and living-room CTV are sold on distinct rate cards (₹155 vs ₹220), have different co-viewing dynamics, and different metro/income profiles."
+    },
+    {
+      "brand": "ZEE5",
+      "propertyIds": [
+        "zee5-ott",
+        "zee5-ctv"
+      ],
+      "environments": [
+        "OTT/App/Web (₹180 CPM, 79M MAU)",
+        "CTV (₹235 CPM, 7.5M MAU)"
+      ],
+      "rationale": "Kept separate across OTT and CTV buying lines after normalizing raw title \"ZEE5: Movies, TV Shows, Series\"."
+    },
+    {
+      "brand": "JioTV+ / Jio Set-Top Box",
+      "propertyIds": [
+        "jiotv-plus-ott",
+        "jiotv-plus-ctv",
+        "jio-set-top-box-ctv"
+      ],
+      "environments": [
+        "OTT (₹155, 18M)",
+        "CTV (₹165, 18M)",
+        "CTV STB (₹165, 15M)"
+      ],
+      "rationale": "Kept separate by buying environment (OTT vs CTV vs STB) and normalized casing (\"Jiotv+\" -> \"JioTV+ (CTV)\", \"Jio Setup Box\" -> \"Jio Set-Top Box\"). Flagged identical 18M MAU across JioTV+ OTT and CTV."
+    }
+  ],
+  "cpmOutliers": [
+    {
+      "propertyId": "sun-nxt-ott",
+      "propertyName": "Sun NXT",
+      "type": "OTT",
+      "cpmInr": 245,
+      "categoryMedian": 155,
+      "severity": "High",
+      "handling": "Retained live with High-CPM Outlier flag; Floor CPM capped at ≤77% of rate card"
+    },
+    {
+      "propertyId": "plex-ott",
+      "propertyName": "Plex (Excluded)",
+      "type": "OTT",
+      "cpmInr": 265,
+      "categoryMedian": 155,
+      "severity": "High",
+      "handling": "Excluded due to non-Indian/unviable inventory + CPM outlier"
+    },
+    {
+      "propertyId": "fun-drama-ott",
+      "propertyName": "Fun Drama",
+      "type": "OTT",
+      "cpmInr": 155,
+      "categoryMedian": 155,
+      "severity": "Notice",
+      "handling": "Retained live with High-CPM Outlier flag; Floor CPM capped at ≤77% of rate card"
+    },
+    {
+      "propertyId": "samsung-tv-plus-ctv",
+      "propertyName": "Samsung TV Plus",
+      "type": "CTV",
+      "cpmInr": 330,
+      "categoryMedian": 220,
+      "severity": "High",
+      "handling": "Retained live with High-CPM Outlier flag; Floor CPM capped at ≤77% of rate card"
+    }
+  ],
+  "excludedProperties": [
+    {
+      "id": "plex-ott",
+      "propertyName": "Plex: Find Movies & TV Shows",
+      "type": "OTT",
+      "cpmInr": 265,
+      "monthlyUsers": 200000,
+      "reason": "Primarily US/global personal media server & Western FAST service; tiny 200K India MAU with non-Indian catalog and high ₹265 CPM outlier.",
+      "category": "Non-Indian"
+    },
+    {
+      "id": "coolita-ctv",
+      "propertyName": "Coolita Channel",
+      "type": "CTV",
+      "cpmInr": 205,
+      "monthlyUsers": 2000000,
+      "reason": "Coolita OS primarily serves Southeast Asian smart TV markets (Indonesia, Vietnam, Thailand); lacks verified Indian audience delivery or local Indian FAST feed.",
+      "category": "Non-Indian"
+    },
+    {
+      "id": "browsehere-ctv",
+      "propertyName": "Browser TV Web - BrowseHere",
+      "type": "CTV",
+      "cpmInr": 220,
+      "monthlyUsers": 3000000,
+      "reason": "Generic smart-TV web browser utility rather than a curated Indian content publisher; fails brand-safety and content-adjacencies standards for CTV media buying.",
+      "category": "Non-Brand-Safe Utility"
+    }
+  ],
+  "flaggedProperties": [
+    {
+      "id": "dramabox-ott",
+      "propertyName": "DramaBox",
+      "flags": [
+        "Name variant normalized",
+        "Global short-drama app with India Hindi/English localization"
+      ],
+      "confidence": "Low",
+      "note": "Short Drama Mobile App (normalized from \"DramaBox - Stream Drama Shorts\")"
+    },
+    {
+      "id": "aaj-tak",
+      "propertyName": "Aaj Tak",
+      "flags": [
+        "Merged duplicate: aajtak.in (Web, 70M) + Aaj Tak Live TV App (OTT, 15M) with assumed 10M overlap"
+      ],
+      "confidence": "Medium",
+      "note": "Merged Web + App/OTT (\"aajtak.in\" + \"Hindi News:Aaj Tak Live TV App\")"
+    },
+    {
+      "id": "viki-ott",
+      "propertyName": "Rakuten Viki",
+      "flags": [
+        "Niche global K-drama OTT (800K India MAU)",
+        "Non-Indian primary catalog (English subtitles)"
+      ],
+      "confidence": "Low",
+      "note": "Asian & K-Drama OTT (normalized from \"Viki: Asian Dramas & Movies\")"
+    },
+    {
+      "id": "jiotv-plus-ott",
+      "propertyName": "JioTV+",
+      "flags": [
+        "Cross-screen MAU warning: identical 18M MAU reported on OTT and CTV rows"
+      ],
+      "confidence": "Medium",
+      "note": "Live TV & OTT Aggregator (normalized from \"JioTV+: LiveTV & OTTs\")"
+    },
+    {
+      "id": "soda-reels-ott",
+      "propertyName": "Soda Reels",
+      "flags": [
+        "Micro-scale inventory (150K MAU)",
+        "Low publisher verification"
+      ],
+      "confidence": "Low",
+      "note": "Micro-Scale Short Drama App (normalized from \"Soda Reels - Drama & show\")"
+    },
+    {
+      "id": "fun-drama-ott",
+      "propertyName": "Fun Drama",
+      "flags": [
+        "Sub-scale inventory (50K MAU)",
+        "CPM-to-Reach Outlier (₹155 CPM for 50K MAU)"
+      ],
+      "confidence": "Low",
+      "note": "Sub-Scale Short Drama App (normalized from \"Fun Drama - Watch Short Dramas\")"
+    },
+    {
+      "id": "jiotv-plus-ctv",
+      "propertyName": "JioTV+ (CTV)",
+      "flags": [
+        "Casing variant normalized (\"Jiotv+\")",
+        "Cross-screen MAU warning: identical 18M MAU reported on OTT and CTV rows"
+      ],
+      "confidence": "Medium",
+      "note": "Smart TV Aggregator App (normalized casing from \"Jiotv+\")"
+    },
+    {
+      "id": "tcl-channel-ctv",
+      "propertyName": "TCL Channel",
+      "flags": [
+        "Global OEM FAST channel mix (limited Indian vernacular verification)",
+        "All-caps normalized"
+      ],
+      "confidence": "Low",
+      "note": "TCL Smart TV FAST App (normalized from \"TCL CHANNEL\")"
+    },
+    {
+      "id": "samsung-tv-plus-ctv",
+      "propertyName": "Samsung TV Plus",
+      "flags": [
+        "CPM Outlier (High): ₹330 vs ₹220 CTV median (+50%)",
+        "All-caps name normalized"
+      ],
+      "confidence": "Medium",
+      "note": "Premium OEM FAST Channels (normalized from \"SAMSUNG TV PLUS\")"
+    },
+    {
+      "id": "movieark-ctv",
+      "propertyName": "MovieArk",
+      "flags": [
+        "Global catalog FAST app (minimal Indian local content)"
+      ],
+      "confidence": "Low",
+      "note": "CTV FAST Movie App (normalized from \"MovieArk: Stream Movies & Live\")"
+    },
+    {
+      "id": "newsbytesapp-web",
+      "propertyName": "newsbytesapp.com",
+      "flags": [
+        "Traffic variance notice: 15M Web MAU appears elevated vs public third-party estimates"
+      ],
+      "confidence": "Medium",
+      "note": "Structured Digital News Portal"
+    },
+    {
+      "id": "learncbse-web",
+      "propertyName": "learncbse.in",
+      "flags": [
+        "Flat-rate Web cluster (₹70 placeholder CPM)",
+        "Under-18 student traffic caveats apply; adult 18+ bands shown"
+      ],
+      "confidence": "Medium",
+      "note": "NCERT Solutions & CBSE K-12 Study Portal"
+    }
+  ],
+  "validationChecks": [
+    {
+      "checkName": "Demographic percentages sum to exactly 100%",
+      "passed": true,
+      "details": "Verified Gender, Age bands, and Household Income bands each sum to 100% across all properties."
+    },
+    {
+      "checkName": "Demographic & Metro user counts sum to Total India Reach",
+      "passed": true,
+      "details": "Verified Largest-Remainder integer allocation sums to exact totalIndiaReach for every property."
+    },
+    {
+      "checkName": "Floor CPM never exceeds rate-card CPM",
+      "passed": true,
+      "details": "Every property has 0 < floorCpmInr <= cpmInr."
+    },
+    {
+      "checkName": "No live property has zero reach",
+      "passed": true,
+      "details": "All 26 live properties have positive monthly reach."
+    },
+    {
+      "checkName": "Unique demographic splits per property",
+      "passed": true,
+      "details": "26 distinct demographic profiles across 26 live properties (zero copy-pasted splits)."
+    }
+  ]
+}
